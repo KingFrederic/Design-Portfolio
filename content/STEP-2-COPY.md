@@ -50,7 +50,7 @@
 
 **The thinking.** Editorial design is hierarchy and pacing: establish the promise on the cover, then build a readable structure that lets the material lead.
 
-**The making.** The source PDF confirms publication and attribution. Until the original cover artwork is added, the on-site composition remains an independent typographic study—not a facsimile.
+**The making.** The supplied 200-page publication PDF is now the artwork shown on the site. Its copyright page and acknowledgement explicitly credit Frederic Idowu / Bels Multimedia for the cover and book layout; the site links directly to the source PDF.
 
 **The outcome.** A published project with a traceable designer credit. The sources do not report readership or commercial outcomes.
 
@@ -82,4 +82,6 @@
 
 > Tell me what you’re building, where the story gets interesting, and who it needs to reach.
 
-**Before publication:** confirm the preferred public name, exact dates and individual deliverables for Reimagining Hope, Afri’Talent and Moov; replace concept story studies with cleared original artwork; provide a confirmed résumé and booking URL if available; and reconcile education/language claims if you want them on the site. The CV in the build deliberately omits disputed education and language details.
+**Source-art status:** the home page now includes six local image previews from the supplied Drive archive. The Disruptor’s Framework cover has a documented individual credit. Rebirth and the other Drive samples are shown with their source folders but without claims of individual authorship. The unpublished/unclear image records remain labeled as archive material, not project-specific deliverables.
+
+**Before publication:** confirm the preferred public name, exact dates and individual deliverables for Reimagining Hope, Afri’Talent and Moov; confirm attribution and rights for the remaining Drive images; clear the archive previews for public use; provide a confirmed résumé and booking URL if available; and reconcile education/language claims if you want them on the site. The CV in the build deliberately omits disputed education and language details.

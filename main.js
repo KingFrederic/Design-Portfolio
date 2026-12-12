@@ -26,7 +26,7 @@ const projects = {
     credit:
       "*Role and deliverables as described in the supplied portfolio; exact contribution and year awaiting final confirmation.",
     sourceLink: "https://online.pubhtml5.com/xexeb/engd/",
-    sourceLabel: "Read the Open Studio brochure",
+    sourceLabel: "Open the original Open Studio brochure",
   },
   afritalent: {
     index: "02 / 04",
@@ -54,6 +54,8 @@ const projects = {
       "The supplied materials describe a programme spanning 12 countries. That is programme context—not a measured result of visual design. The strongest portfolio evidence here is the breadth of touchpoints and the coordination challenge.",
     credit:
       "*Role and programme scope drawn from the supplied portfolio; individual deliverables and attribution should be reconciled against the source archive.",
+    sourceLink: "https://meet-grace.my.canva.site/fredoluportfolio/?lang=en-US#page-1",
+    sourceLabel: "Open the original Afri’Talent portfolio page",
   },
   disruptor: {
     index: "03 / 04",
@@ -66,6 +68,8 @@ const projects = {
     role: "Cover & book layout",
     context: "Young Influencers Network",
     art: "disruptor",
+    artwork: "/assets/archive/disruptors-framework-cover.png",
+    artworkAlt: "Published cover of The Disruptor’s Framework from the supplied book PDF.",
     artWord: "THE<br /><em>DISRUPTOR’S</em><br />FRAMEWORK",
     artCaption: "YOUNG INFLUENCERS NETWORK · 2020",
     source: "THE DISRUPTOR’S FRAMEWORK",
@@ -76,11 +80,13 @@ const projects = {
     process:
       "Editorial design is an exercise in hierarchy and pacing: establish a clear visual promise on the cover, then carry it through a readable structure that lets the material lead. The available source establishes the commission and credit, not a detailed process archive.",
     execution:
-      "The source PDF contains the publication and confirms cover and layout attribution. Original artwork has not yet been supplied to the site, so the typographic composition shown here is a new editorial study—not a facsimile of the published cover.",
+      "The supplied PDF is the published work itself. Its cover is shown here as supplied, and the colophon and acknowledgements credit Frederic Idowu / Bels Multimedia for both cover and book layout.",
     outcome:
       "A published work with a verifiable credit gives the portfolio a direct, inspectable link between designer and deliverable. No readership or commercial results were provided in the source, so none are implied here.",
     credit:
       "Cover and book layout credited to Frederic Idowu / Bels Multimedia in the supplied publication.",
+    sourceLink: "https://drive.google.com/file/d/1ZxsrF79TGdpVoANWX3AiM2DKQ72aAqpz/view",
+    sourceLabel: "Open the supplied publication PDF",
   },
   moov: {
     index: "04 / 04",
@@ -108,6 +114,8 @@ const projects = {
       "The supplied portfolio attributes a combined +45% campaign-engagement figure across Moov and FBUX—not an individually measured Moov result. I have deliberately not used that combined figure as proof of this project’s performance.",
     credit:
       "*Project dates and role wording follow the supplied portfolio; exact dates, individual deliverables and any Moov-specific performance data require confirmation.",
+    sourceLink: "https://meet-grace.my.canva.site/fdp/?lang=en#page-1",
+    sourceLabel: "Open the original Moov portfolio page",
   },
 };
 
@@ -123,7 +131,7 @@ function renderCase(project) {
   caseContent.innerHTML = `
     <header class="case-hero"><div><span class="case-kicker">${p.label}</span><h1 class="case-title" id="case-title">${p.title}</h1><p class="case-subtitle">${p.subtitle}</p></div><span class="case-index">${p.index}</span></header>
     <div class="case-facts">${fact("DISCIPLINE", p.category)}${fact("YEAR", p.year)}${fact("ROLE", p.role)}${fact("CONTEXT", p.context)}</div>
-    <div class="case-art case-art-${p.art}" role="img" aria-label="Original typographic story study for ${p.source}; not a reproduction of delivered project artwork"><div class="case-art-inner"><span class="case-art-word">${p.artWord}</span></div><div class="case-art-caption"><span>${p.source}</span><span>${p.artCaption}</span></div></div>
+    ${p.artwork ? `<figure class="case-art-real"><img src="${p.artwork}" alt="${p.artworkAlt}" /><figcaption><span>${p.source}</span><span>SUPPLIED PUBLICATION · DOCUMENTED DESIGN CREDIT</span></figcaption></figure>` : `<div class="case-art-unavailable"><span>ORIGINAL PROJECT ARTWORK</span><strong>Not included in the local source archive.</strong><p>Rather than substitute a newly invented visual, this case links to the original portfolio or publication source below.</p></div>`}
     <section class="case-content-grid"><div class="case-aside">01 / The brief</div><div class="case-copy"><h2>Start with what needs to <em>be felt.</em></h2><p>${p.brief}</p><h3>My role</h3><p>${p.roleCopy}</p></div></section>
     <section class="case-content-grid"><div class="case-aside">02 / The thinking</div><div class="case-copy"><h2>Find the signal.<br /><em>Build the system.</em></h2><p>${p.process}</p></div></section>
     <section class="case-content-grid"><div class="case-aside">03 / The making</div><div class="case-copy"><h2>Bring the idea<br />into <em>the world.</em></h2><p>${p.execution}</p><h3>Impact & outcome</h3><p>${p.outcome}</p><div class="case-outcome"><strong>What the source supports</strong>${p.credit}</div>${p.sourceLink ? `<a class="text-link" href="${p.sourceLink}" target="_blank" rel="noreferrer">${p.sourceLabel} <span>↗</span></a>` : ""}</div></section>
@@ -177,6 +185,19 @@ if (initialCase && projects[initialCase]) {
   caseDialog.showModal();
 }
 
+const archiveTrack = document.querySelector("#archive-track");
+document.querySelectorAll("[data-archive-step]").forEach((button) =>
+  button.addEventListener("click", () => {
+    const firstItem = archiveTrack.querySelector(".archive-item");
+    const amount = firstItem?.getBoundingClientRect().width || 420;
+    archiveTrack.scrollBy({
+      left: (amount + 18) * Number(button.dataset.archiveStep),
+      behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
+        ? "instant"
+        : "smooth",
+    });
+  }),
+);
 document.querySelectorAll(".filter-button").forEach((button) =>
   button.addEventListener("click", () => {
     const filter = button.dataset.filter;

@@ -51,7 +51,6 @@ def entry(y, title, meta, lines):
 
 y = entry(605, "Afri'Talent Bootcamp", "2025  |  Design Director, per source portfolio", ["Bilingual identity system across programme, campaign and event", "touchpoints for a twelve-country talent initiative."])
 y = entry(y, "Reimagining Hope Residency", "2025 programme  |  Public programme and Open Studio", ["Six-week Lagos residency culminating in an Open Studio and a", "62-page publication; individual design credit under review."])
-y = entry(y, "The Disruptor's Framework", "2020  |  Cover and book layout", ["Published summit compilation. Cover and layout credit names", "Frederic Idowu / Bels Multimedia."])
 y = entry(y, "Moov", "Brand concept  |  Fitness and nutrition", ["Inclusive direction for a brand built around progress and", "vitality. Project-specific artwork and results to be confirmed."])
 
 section(right, 631, "Practice")

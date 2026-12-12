@@ -1,9 +1,12 @@
-import { archiveItems, categories, projects } from "./content/projects.js";
+import { categories, projects } from "./content/projects.js";
+import { galleryCategories, galleryItems } from "./content/gallery.js";
 
 const filtersRoot = document.querySelector("#filters");
 const projectList = document.querySelector("#project-list");
 const projectCount = document.querySelector("#project-count");
-const archiveTrack = document.querySelector("#archive-track");
+const galleryFiltersRoot = document.querySelector("#gallery-filters");
+const galleryGrid = document.querySelector("#gallery-grid");
+const galleryCount = document.querySelector("#gallery-count");
 const caseDialog = document.querySelector("#case-dialog");
 const caseContent = document.querySelector("#case-content");
 const closeCase = document.querySelector(".case-close");
@@ -11,6 +14,7 @@ const toast = document.querySelector(".toast");
 let lastFocus = null;
 let toastTimer;
 let activeFilter = "all";
+let activeGalleryFilter = "all";
 
 const escapeHTML = (value = "") =>
   String(value).replace(/[&<>"']/g, (character) => ({
@@ -53,20 +57,25 @@ function renderProjects() {
   });
 }
 
-function renderArchive() {
-  archiveTrack.innerHTML = archiveItems.map((item) => `
-    <figure class="archive-item">
-      <a class="archive-image-link" href="${escapeHTML(item.image)}" target="_blank" rel="noreferrer" aria-label="Open ${escapeHTML(item.title)} image">
-        <img src="${escapeHTML(item.image)}" alt="${escapeHTML(item.alt)}" loading="lazy" />
-        <span class="image-open" aria-hidden="true">↗</span>
-      </a>
-      <figcaption>
-        <span class="archive-source">${escapeHTML(item.source)}</span>
-        <strong>${escapeHTML(item.title)}</strong>
-        <span>${escapeHTML(item.note)}</span>
-        <a class="archive-folder-link" href="${escapeHTML(item.link)}" target="_blank" rel="noreferrer">Open source folder ↗</a>
-      </figcaption>
+function renderGalleryFilters() {
+  galleryFiltersRoot.innerHTML = galleryCategories.map(({ id, label }) => {
+    const count = id === "all"
+      ? galleryItems.length
+      : galleryItems.filter((item) => item.categoryId === id).length;
+    return `<button class="gallery-filter${id === activeGalleryFilter ? " is-active" : ""}" type="button" data-gallery-filter="${escapeHTML(id)}" aria-pressed="${id === activeGalleryFilter}">${escapeHTML(label)} <span>${String(count).padStart(2, "0")}</span></button>`;
+  }).join("");
+}
+
+function renderGallery() {
+  const shown = activeGalleryFilter === "all"
+    ? galleryItems
+    : galleryItems.filter((item) => item.categoryId === activeGalleryFilter);
+  galleryGrid.innerHTML = shown.map((item) => `
+    <figure class="gallery-card">
+      <div class="gallery-image-frame"><img src="${escapeHTML(item.image)}" alt="${escapeHTML(item.alt)}" loading="lazy" decoding="async" /></div>
+      <figcaption><span>${escapeHTML(item.categoryLabel)}</span><strong>${escapeHTML(item.title)}</strong></figcaption>
     </figure>`).join("");
+  galleryCount.textContent = `${String(shown.length).padStart(2, "0")} ${shown.length === 1 ? "IMAGE" : "IMAGES"}`;
 }
 
 function projectMarkup(project) {
@@ -79,8 +88,8 @@ function projectMarkup(project) {
   ];
   const image = project.artwork
     ? `<figure class="case-artwork"><img src="${escapeHTML(project.artwork)}" alt="${escapeHTML(project.artworkAlt)}" /><figcaption>${escapeHTML(project.evidence)}</figcaption></figure>`
-    : `<div class="case-artwork-missing"><span>PROJECT ARTWORK</span><strong>Not matched to this project in the supplied local archive.</strong><p>Source imagery remains in its original folder or linked portfolio page; it is not substituted with an unrelated sample.</p></div>`;
-  const sources = project.sources.map((source) => `<a href="${escapeHTML(source.href)}" target="_blank" rel="noreferrer">${escapeHTML(source.label)} <span aria-hidden="true">↗</span></a>`).join("");
+    : `<div class="case-artwork-missing"><span>PROJECT ARTWORK</span><strong>Not matched to this project in the supplied local archive.</strong><p>No external artwork is embedded or linked here, and no unrelated archive sample is substituted.</p></div>`;
+  const sources = project.sources.map((source) => `<span>${escapeHTML(source)}</span>`).join("");
   return `<header class="case-header"><div><p class="case-kicker">${escapeHTML(project.number)} / ${escapeHTML(project.date)} <span>·</span> ${escapeHTML(project.categoryLabels.join(" · "))}</p><h1 class="case-title" id="case-title">${escapeHTML(project.title)}</h1><p class="case-descriptor">${escapeHTML(project.descriptor)}</p></div><span class="case-evidence">${escapeHTML(project.evidence)}</span></header>
     ${image}
     <div class="case-facts">${facts.map(([label, text]) => `<section class="case-fact"><h2>${escapeHTML(label)}</h2><p>${escapeHTML(text)}</p></section>`).join("")}</div>
@@ -123,15 +132,12 @@ filtersRoot.addEventListener("click", (event) => {
   renderProjects();
 });
 
-document.querySelectorAll("[data-archive-step]").forEach((button) => {
-  button.addEventListener("click", () => {
-    const first = archiveTrack.querySelector(".archive-item");
-    const distance = first?.getBoundingClientRect().width ?? 360;
-    archiveTrack.scrollBy({
-      left: (distance + 20) * Number(button.dataset.archiveStep),
-      behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
-    });
-  });
+galleryFiltersRoot.addEventListener("click", (event) => {
+  const button = event.target.closest("[data-gallery-filter]");
+  if (!button) return;
+  activeGalleryFilter = button.dataset.galleryFilter;
+  renderGalleryFilters();
+  renderGallery();
 });
 
 closeCase.addEventListener("click", () => closeCaseDialog());
@@ -185,4 +191,5 @@ document.querySelector(".copy-email").addEventListener("click", async (event) =>
 document.querySelector("#year").textContent = new Date().getFullYear();
 renderFilters();
 renderProjects();
-renderArchive();
+renderGalleryFilters();
+renderGallery();

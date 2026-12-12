@@ -1,14 +1,16 @@
 # Supplied visual archive: review and attribution notes
 
-This list is the provenance note for `/assets/archive/` previews used on the portfolio page. The local copies were selected from materials supplied in Google Drive and are labeled by their source folders.
+The portfolio bundles a curated set of 149 supplied design images in `public/assets/gallery/`, grouped by their source design type. Each image is served from this website; the gallery has no external image URLs or click-through image links. The collection remains explicitly separate from named case studies where individual authorship or project context is not established.
 
-| Local preview | Supplied source | What is documented | Portfolio treatment |
+| Local collection | Supplied source | What is documented | Portfolio treatment |
 |---|---|---|---|
-| `disruptors-framework-cover.png` | `BOOK DESIGNS/The DISRUPTOR'S FRAMEWORK.pdf` | PDF colophon and acknowledgements credit Frederic Idowu / Bels Multimedia for cover and book layout. | Presented as a credited publication; links to the original Drive PDF. |
-| `rebirth.jpg` | `rebirth resources/Group of 15 Objects.jpg` (filename in Drive) | Supplied Rebirth resource; Frederic's portfolio separately lists a Senior Brand Identity Manager role at Rebirth Christian Center. This individual artwork's authorship is not confirmed. | Labeled as supplied archive material, not a verified authored deliverable. Links to source folder and portfolio role listing. |
-| `brochure.jpg` | `Brochures/0b8096235b03791fda612f07b254ef43.jpg` | Image file in the supplied Brochures folder; no project title or individual creator credit established. | Labeled as an editorial sample from the archive; no authorship claim. |
-| `ebook.jpg` | `Ebooks designs/643c4e65fe783c66c6e4020dd0446d0f.jpg` | Image file in the supplied Ebooks designs folder; project and individual creator not established. | Labeled as a publication sample; no authorship claim. |
-| `flyer.jpg` | `Flyers Design/IMG_3790.PNG` | Image file in the supplied Flyers Design folder; project and individual creator not established. | Labeled as a campaign flyer sample; no authorship claim. |
-| `presentation.jpg` | `Presentation designs/Glory.jpg` | Image file in the supplied Presentation designs folder; project and individual creator not established. | Labeled as a visual-system sample; no authorship claim. |
+| `disruptors-framework-cover.png` | `BOOK DESIGNS/The DISRUPTOR'S FRAMEWORK.pdf` | PDF colophon and acknowledgements credit Frederic Idowu / Bels Multimedia for cover and book layout. | Presented as a credited publication in the hero and project record. |
+| `gallery/rebirth/` | `rebirth resources/` top-level design images | Source folder identifies Rebirth resources; portfolio separately lists a Senior Brand Identity Manager role at Rebirth Christian Center. Individual artwork authorship is not confirmed. | Labeled as supplied archive samples, not verified authored deliverables. |
+| `gallery/brochures/` | `Brochures/` | Seven image files; no project titles or individual creator credits established in the folder. | Categorized as supplied brochure samples; no authorship claim. |
+| `gallery/ebooks/` | `Ebooks designs/` | Ten image files; project and individual creator not established. | Categorized as supplied publication samples; no authorship claim. |
+| `gallery/flyers/` | `Flyers Design/` | Seven image files; project and individual creator not established. | Categorized as supplied flyer samples; no authorship claim. |
+| `gallery/presentations/` | `Presentation designs/` | Six image files; individual project and designer credit not established. | Categorized as supplied presentation samples; no authorship claim. |
+| `gallery/more-flyers/` | `rebirth resources/more flyers/` | 54 image files, with file names but no confirmed designer credit. | Categorized as supplied archive samples; no authorship claim. |
+| `gallery/october/` | `rebirth resources/October/` | 37 image files, with file names but no confirmed designer credit. | Categorized as supplied archive samples; no authorship claim. |
 
-The six images are review selections, not a full catalog of the supplied Drive. Original downloads and the review contact sheets are retained in the ignored `google_drive/` and `.arena/` folders. No item other than the credited publication cover is represented as verified individual authorship. Confirm permission to publish all remaining third-party and client-branded material before public launch.
+The Rebirth source also contains a 460-file personal photo folder and a folder of two videos. These are not included because they are not design artwork and may depict people who have not consented to public-portfolio use. Confirm permission to publish the included third-party/client-branded design material and individual credits before public launch.

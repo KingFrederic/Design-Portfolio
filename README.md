@@ -1,28 +1,30 @@
 # Frederic Idowu — Portfolio
 
-A responsive, single-page editorial portfolio built around the “Cinematic Journey” direction. Vanilla HTML, CSS and JavaScript; Vite is used for local development and production builds.
+A responsive, editorial portfolio built from source-listed projects and supplied artwork. It uses semantic HTML, CSS, and vanilla JavaScript; Vite provides local development and production builds.
 
 ## Run locally
 
 ```sh
-npm install
+npm ci
 npm run dev
 ```
 
-Vite binds to `0.0.0.0` for local previews. Build the static site with `npm run build`; output is written to `dist/`. Preview the build with `npm run preview`.
+Vite binds to `0.0.0.0` for live previews. Build the static site with `npm run build`; output is written to `dist/`. Preview a production build with `npm run preview`.
 
 ## Project structure
 
-- `index.html` — accessible page structure, metadata and navigation.
-- `styles.css` — responsive layouts, bespoke typographic story studies and motion.
-- `main.js` — case-study content, history-aware dialogs, discipline filters, mobile menu, and micro-interactions.
-- `content/STEP-2-COPY.md` — recruiter-facing portfolio copy and source/credit caveats.
-- `public/assets/fonts/` — locally served font files and their licenses.
-- `public/Frederic-Idowu-Resume.pdf` — generated one-page résumé.
-- `scripts/make_resume.py` — reproducible standard-library PDF generator.
+- `index.html` — page structure, metadata, navigation, About, and Contact.
+- `styles.css` — responsive editorial layout, type hierarchy, and restrained interaction states.
+- `main.js` — project filters, source archive rail, accessible case dialog, mobile navigation, and email copy action.
+- `content/projects.js` — project records, categories, case-study facts, source links, and archive-image captions. This is the single data source for work cards and case views.
+- `content/STEP-2-COPY.md` — content and attribution guardrails for future edits.
+- `content/SOURCE-ART-REVIEW.md` — image provenance and authorship notes.
+- `public/assets/archive/` — local display copies of source artwork; source captions are rendered from `content/projects.js`.
+- `public/assets/fonts/` — local font files and licenses.
+- `public/Frederic-Idowu-Resume.pdf` — downloadable résumé.
 
-## Source & attribution notes
+## Content and attribution
 
-The supplied sources contain conflicting dates and roles for some projects, image files that could not be reviewed in this environment, and books/design samples with explicit credits to other people. The site uses original typographic story studies in place of unreviewed archive artwork; those studies are clearly labeled and are not represented as delivered work. Project case-study copy distinguishes documented role claims from program outcomes and does not present the latter as design KPIs. See `content/STEP-2-COPY.md` for the details and remaining checks.
+The *Disruptor’s Framework* cover and book layout have a documented credit in the supplied publication. The other named projects are presented with source-described context and explicit role/date qualifications where records need confirmation. Process notes, personal takeaways, and design-attributed metrics are not invented where the supplied sources do not provide them. Unassigned Drive images appear only in a separate, attributed source archive—not as project deliverables.
 
-Before publishing to a permanent domain, reconcile role/date and individual-contribution questions against the original archive and replace the story studies with reviewed, cleared project images. The résumé deliberately excludes disputed education and language claims.
+Before public launch, confirm the remaining project dates, individual deliverables, source-image permissions, and résumé/profile details noted in `content/STEP-2-COPY.md`.

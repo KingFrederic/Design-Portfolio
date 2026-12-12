@@ -26,9 +26,7 @@ export const projects = [
     evidence: "Authorship documented in the supplied publication.",
     artwork: "/assets/archive/disruptors-framework-cover.png",
     artworkAlt: "Published cover of The Disruptor’s Framework, a Young Influencers Network publication.",
-    sources: [
-      { label: "Open the supplied publication PDF", href: "https://drive.google.com/file/d/1ZxsrF79TGdpVoANWX3AiM2DKQ72aAqpz/view" },
-    ],
+    sources: ["Supplied publication PDF — copyright page and acknowledgements."],
   },
   {
     id: "hope",
@@ -47,10 +45,7 @@ export const projects = [
     evidence: "Project and programme context documented; individual asset credit and design scope need confirmation.",
     artwork: null,
     artworkAlt: "",
-    sources: [
-      { label: "Open the original Open Studio brochure", href: "https://online.pubhtml5.com/xexeb/engd/" },
-      { label: "Open the supplied design portfolio", href: "https://meet-grace.my.canva.site/fdp/?lang=en" },
-    ],
+    sources: ["Original Open Studio brochure", "Supplied design portfolio"],
   },
   {
     id: "afritalent",
@@ -69,10 +64,7 @@ export const projects = [
     evidence: "Programme scope and portfolio role are source-described; individual deliverables and attribution need confirmation.",
     artwork: null,
     artworkAlt: "",
-    sources: [
-      { label: "Open the supplied projects portfolio", href: "https://meet-grace.my.canva.site/fredoluportfolio/?lang=en-GB#page-0" },
-      { label: "Open the Afri’Talent highlight", href: "https://www.canva.com/design/DAGwSLQMX-0/O_D-xLWmB23JfxXKhho2Bg/view?embed" },
-    ],
+    sources: ["Supplied projects portfolio", "Afri’Talent programme highlight"],
   },
   {
     id: "moov",
@@ -91,51 +83,6 @@ export const projects = [
     evidence: "Project brief and role are described in the portfolio; original Moov artwork is not present in the supplied local archive.",
     artwork: null,
     artworkAlt: "",
-    sources: [
-      { label: "Open the original Moov portfolio page", href: "https://meet-grace.my.canva.site/fdp/?lang=en#page-1" },
-    ],
-  },
-];
-
-export const archiveItems = [
-  {
-    title: "Rebirth resource image",
-    source: "Rebirth resources · Google Drive",
-    note: "Individual authorship is not confirmed. Shown as source material, not as a Frederic-authored project deliverable.",
-    image: "/assets/archive/rebirth.jpg",
-    alt: "Rebirth Christian Center event poster featuring a woman speaking into a microphone.",
-    link: "https://drive.google.com/drive/folders/1-3F8pa9r1y7jOyoa0uAP-_ewsQhCqPv_",
-  },
-  {
-    title: "Brochure layout sample",
-    source: "Brochures · Google Drive",
-    note: "The source folder does not identify this project or an individual designer credit.",
-    image: "/assets/archive/brochure.jpg",
-    alt: "Open red editorial contents spread with large page numbers and white typography.",
-    link: "https://drive.google.com/drive/folders/11KHszl45bCzzAqP7Cf3XddmjNrSCMp78",
-  },
-  {
-    title: "Publication sample",
-    source: "Ebooks designs · Google Drive",
-    note: "Project context and individual authorship are not documented in the folder.",
-    image: "/assets/archive/ebook.jpg",
-    alt: "Open blue-and-white editorial book spread with oversized numerals and text blocks.",
-    link: "https://drive.google.com/drive/folders/1-4WPIurk7I4eUiFEDYn_GRVpr1Z4vuTL",
-  },
-  {
-    title: "Campaign flyer sample",
-    source: "Flyers Design · Google Drive",
-    note: "Project context and individual authorship are not documented in the folder.",
-    image: "/assets/archive/flyer.jpg",
-    alt: "Red and yellow business promotion flyer with a car and prominent headline type.",
-    link: "https://drive.google.com/drive/folders/1-3phlSDJPsaLxPpe8OBg30lMY9Tb0Gi5",
-  },
-  {
-    title: "Visual system sample",
-    source: "Presentation designs · Google Drive",
-    note: "The folder does not identify an individual project or designer credit.",
-    image: "/assets/archive/presentation.jpg",
-    alt: "Tall board showing a series of teal and cyan visual design slides.",
-    link: "https://drive.google.com/drive/folders/1-2VD8qoTXHkoaUqsxscLPFCvlExr1Iqg",
+    sources: ["Original Moov portfolio page"],
   },
 ];

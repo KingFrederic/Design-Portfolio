@@ -1,0 +1,1 @@
+Locally bundled display copies of supplied design archive images, grouped by the original source-folder type. Images are optimized WebP files referenced by content/gallery.js. The gallery is explicitly labeled as archive material where project identity and individual designer credit are not established. Personal photo albums and video files are intentionally excluded.

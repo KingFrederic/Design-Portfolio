@@ -1,1 +1,0 @@
-The Disruptor's Framework cover is the supplied publication cover; the PDF colophon and acknowledgements credit Frederic Idowu / Bels Multimedia for cover and book layout. Remaining archive artwork is bundled under /assets/gallery/ as locally stored, source-folder-grouped samples. The site shows these as archive material unless individual authorship is confirmed.

@@ -10,27 +10,8 @@ export const categories = [
 // the record says so rather than filling the gap with invented case-study copy.
 export const projects = [
   {
-    id: "disruptor",
-    number: "01",
-    title: "The Disruptor’s Framework",
-    descriptor: "Cover & book layout",
-    categoryIds: ["editorial"],
-    categoryLabels: ["Visual & editorial", "Publication"],
-    date: "2020",
-    context: "A Young Influencers Network publication compiling sessions from the 2020 summit.",
-    goal: "The supplied PDF is the published work. It identifies the book as a compilation of sessions from seven thought leaders.",
-    role: "Cover and book layout. The publication’s copyright page and acknowledgements credit Frederic Idowu / Bels Multimedia.",
-    process: "The source confirms the delivered cover and book layout, but it does not include a process record or decision notes.",
-    outcome: "Publication is confirmed. No readership, commercial result, or design-attributed metric is supplied.",
-    takeaway: "A first-person reflection was not included in the source material; add Frederic’s own takeaway rather than invent one.",
-    evidence: "Authorship documented in the supplied publication.",
-    artwork: "/assets/archive/disruptors-framework-cover.png",
-    artworkAlt: "Published cover of The Disruptor’s Framework, a Young Influencers Network publication.",
-    sources: ["Supplied publication PDF — copyright page and acknowledgements."],
-  },
-  {
     id: "hope",
-    number: "02",
+    number: "01",
     title: "Reimagining Hope Residency",
     descriptor: "Open Studio · Lagos",
     categoryIds: ["campaign", "editorial"],
@@ -49,7 +30,7 @@ export const projects = [
   },
   {
     id: "afritalent",
-    number: "03",
+    number: "02",
     title: "Afri’Talent Bootcamp",
     descriptor: "Creative programme · 2025",
     categoryIds: ["identity", "campaign"],
@@ -68,7 +49,7 @@ export const projects = [
   },
   {
     id: "moov",
-    number: "04",
+    number: "03",
     title: "Moov",
     descriptor: "Fitness & nutrition · Brand project",
     categoryIds: ["identity"],

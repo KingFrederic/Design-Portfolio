@@ -229,6 +229,13 @@ img { max-width: 100%; }
 .project-art-footer { width: 100%; margin-top: 15px; padding-top: 9px; border-top: 1px solid currentColor; font-size: 7px; font-weight: 700; letter-spacing: .14em; }
 .project-art-shape { pointer-events: none; }
 .project-card-info { padding: 19px 19px 18px; }
+.project-partner-strip { min-height: 28px; margin-bottom: 11px; display: flex; align-items: center; gap: 5px; }
+.project-partner-mark { width: 58px; height: 28px; padding: 3px 5px; display: grid; place-items: center; overflow: hidden; border: 1px solid rgba(15, 15, 18, .08); border-radius: 5px; background: #f8f7f0; }
+.project-partner-mark img { width: 100%; height: 100%; display: block; object-fit: contain; }
+.partner-fit, .partner-tikera { border-color: rgba(255, 255, 255, .1); background: #09090b; }
+.project-partner-mark.partner-au { width: 66px; }
+.project-partner-mark.partner-fit { width: 31px; }
+.project-partner-mark.partner-tikera { width: 31px; }
 .project-card-meta { display: flex; justify-content: space-between; gap: 10px; color: var(--muted); font-size: 8px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; }
 .project-card-meta span:first-child { color: var(--accent); flex: 0 0 auto; }
 .project-card-meta span:last-child { text-align: right; }
@@ -424,6 +431,37 @@ img { max-width: 100%; }
 .case-next a span { color: var(--muted-2); font-size: 8px; font-weight: 700; letter-spacing: .13em; }
 .case-next a strong { display: flex; align-items: center; justify-content: space-between; gap: 8px; color: var(--text); font-size: 14px; }
 .case-next a i { color: var(--accent); font-size: 16px; font-style: normal; }
+
+/* Partner organization context and logo marks */
+.partner-context-section { padding-block: clamp(54px, 7vw, 86px); border-block: 1px solid rgba(255, 255, 255, .07); background: #151519; }
+.partner-context-grid { display: grid; grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr); align-items: center; gap: 28px clamp(30px, 7vw, 95px); }
+.partner-context-copy h2 { margin: 14px 0 15px; color: var(--text); font-size: clamp(38px, 5vw, 59px); font-weight: 700; line-height: .98; letter-spacing: -.07em; }
+.partner-context-copy h2 em { color: var(--accent); font-style: normal; }
+.partner-context-copy p:not(.eyebrow) { max-width: 570px; margin: 0 0 13px; color: #bdbdc1; font-size: 12px; line-height: 1.8; }
+.partner-context-copy .text-arrow { margin-top: 5px; font-size: 10px; }
+.partner-context-sources { margin-top: 11px; display: grid; justify-items: start; gap: 6px; }
+.partner-context-sources .text-arrow { margin-top: 0; }
+.partner-logo-wall { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.organization-tile { min-height: 128px; padding: 15px; display: grid; grid-template-rows: minmax(48px, 1fr) auto auto; align-items: center; gap: 6px; overflow: hidden; border: 1px solid rgba(255, 255, 255, .12); border-radius: 11px; color: var(--ink); background: #f8f7f0; transition: transform .18s ease, border-color .18s ease; }
+.organization-tile:hover { border-color: var(--accent); transform: translateY(-2px); }
+.organization-tile img { max-width: 100%; max-height: 55px; justify-self: center; display: block; object-fit: contain; }
+.organization-tile > span { color: #252521; font-size: 10px; font-weight: 700; line-height: 1.25; }
+.organization-tile small { color: #676760; font-size: 8px; line-height: 1.25; }
+.organization-tile.org-au img { max-width: 100%; }
+.organization-tile.org-text-only { grid-template-rows: 1fr auto; }
+.organization-tile.org-text-only .text-organization-name { align-self: end; color: #252521; font-size: 27px; font-weight: 700; letter-spacing: -.06em; line-height: 1; }
+.organization-tile.org-fit, .organization-tile.org-tikera { color: #fff; background: #08080a; }
+.organization-tile.org-fit > span, .organization-tile.org-tikera > span { color: #f5f5ef; }
+.organization-tile.org-fit small, .organization-tile.org-tikera small { color: #a8a8ab; }
+.organization-tile.org-fit img { max-height: 62px; }
+.organization-tile.org-tikera img { max-height: 61px; }
+.partner-attribution { grid-column: 1 / -1; max-width: 900px; margin: 0; color: var(--muted-2); font-size: 8px; line-height: 1.65; }
+.ministry-context-section { background: linear-gradient(105deg, #151519, #19171a); }
+.ministry-context-grid { grid-template-columns: minmax(0, 1fr) minmax(270px, .62fr); }
+.ministry-logo-wall { grid-template-columns: 1fr; justify-items: end; }
+.organization-tile.org-fmactce { width: min(100%, 355px); min-height: 236px; padding: 17px; }
+.organization-tile.org-fmactce img { max-height: 145px; }
+.organization-tile.org-fmactce > span { font-size: 9px; }
 
 /* About page */
 .page-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, .6fr); align-items: center; gap: clamp(35px, 8vw, 120px); }
@@ -693,6 +731,14 @@ img { max-width: 100%; }
   .scope-list p { font-size: 12px; }
   .case-next { padding-bottom: 38px; grid-template-columns: 1fr; }
   .case-next a { padding: 14px; }
+  .partner-context-grid, .ministry-context-grid { grid-template-columns: 1fr; gap: 25px; }
+  .project-partner-strip { min-height: 25px; margin-bottom: 8px; gap: 4px; }
+  .project-partner-mark { height: 25px; padding: 2px 4px; }
+  .project-partner-mark.partner-au { width: 55px; }
+  .project-partner-mark.partner-fit, .project-partner-mark.partner-tikera { width: 27px; }
+  .partner-context-copy h2 { font-size: clamp(40px, 11vw, 55px); }
+  .ministry-logo-wall { justify-items: stretch; }
+  .organization-tile.org-fmactce { width: 100%; min-height: 205px; }
   .page-hero { grid-template-columns: 1fr; gap: 25px; }
   .about-hero { min-height: 0; padding-block: 52px 56px; }
   .page-hero-copy h1 { font-size: clamp(57px, 15vw, 81px); }
@@ -727,6 +773,8 @@ img { max-width: 100%; }
   .hero-visual { height: 385px; }
   .hero-specialties { font-size: 8px; }
   .project-card { grid-template-columns: .78fr 1fr; }
+  .project-partner-mark.partner-au { width: 48px; }
+  .project-partner-mark.partner-fit, .project-partner-mark.partner-tikera { width: 24px; }
   .project-art { padding: 11px; }
   .project-card-info { padding: 11px; }
   .project-card h3 { font-size: 16px; }

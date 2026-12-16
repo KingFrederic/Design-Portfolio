@@ -41,6 +41,10 @@ document.querySelectorAll("[data-year]").forEach((node) => {
 });
 
 function projectCardMarkup(project) {
+  const partnerLogos = (project.partners || []).map((partner) => `<span class="project-partner-mark partner-${escapeHTML(partner.id)}"><img src="${escapeHTML(partner.logo)}" alt="${escapeHTML(partner.logoAlt || `${partner.name} logo`)}" loading="lazy" /></span>`).join("");
+  const partnerStrip = partnerLogos
+    ? `<div class="project-partner-strip" role="group" aria-label="Organization marks referenced for ${escapeHTML(project.title)}">${partnerLogos}</div>`
+    : "";
   return `<a class="project-card reveal" href="${escapeHTML(project.href)}" aria-label="Open ${escapeHTML(project.title)} project page">
     <div class="project-art project-art-${escapeHTML(project.id)}" aria-hidden="true">
       <span class="project-art-index">${escapeHTML(project.number)} <i>/ 03</i></span>
@@ -51,6 +55,7 @@ function projectCardMarkup(project) {
       <span class="project-art-shape"></span>
     </div>
     <div class="project-card-info">
+      ${partnerStrip}
       <div class="project-card-meta"><span>${escapeHTML(project.year)}</span><span>${escapeHTML(project.label)}</span></div>
       <h3>${escapeHTML(project.title)}</h3>
       <p>${escapeHTML(project.summary)}</p>

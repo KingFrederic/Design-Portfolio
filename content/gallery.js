@@ -176,6 +176,62 @@ export const galleryItems = [
     "alt": "Supplied design archive image, Flyers & campaigns; file title Image 3791. Individual authorship is not confirmed."
   },
   {
+    "categoryId": "flyers",
+    "categoryLabel": "Flyers & campaigns",
+    "title": "Eid Mubarak · Eid al-Kabir",
+    "image": "/assets/gallery/flyers/eid-al-kabir-2025.webp",
+    "alt": "MadHouse Eid al-Kabir greeting with gold lanterns and a Qur’an stand; wishes viewers joy, love and togetherness, and ends with Barka Da Sallah."
+  },
+  {
+    "categoryId": "flyers",
+    "categoryLabel": "Flyers & campaigns",
+    "title": "Creative Economy Summit · Speaker feature",
+    "image": "/assets/gallery/flyers/creative-economy-summit-speaker.webp",
+    "alt": "Speaker feature for Bayo Omoboriowo, Founder and Director of Tikera Africa and MadHouse, for an Africa creative-economy summit in Kigali, Rwanda, August 28–31."
+  },
+  {
+    "categoryId": "flyers",
+    "categoryLabel": "Flyers & campaigns",
+    "title": "PARASTASI · Performing Arts",
+    "image": "/assets/gallery/flyers/parastasi-2025.webp",
+    "alt": "Gold-and-black PARASTASI event poster spotlighting Africa’s emerging performing artists, scheduled for June 27, 2025 at MadHouse, UNILAG."
+  },
+  {
+    "categoryId": "flyers",
+    "categoryLabel": "Flyers & campaigns",
+    "title": "Democracy Day · MadHouse",
+    "image": "/assets/gallery/flyers/democracy-day-2025.webp",
+    "alt": "MadHouse Democracy Day greeting featuring a green sculptural map of Nigeria and a message about speaking with courage and standing together."
+  },
+  {
+    "categoryId": "flyers",
+    "categoryLabel": "Flyers & campaigns",
+    "title": "Africa Reimagined",
+    "image": "/assets/gallery/flyers/africa-reimagined.webp",
+    "alt": "Campaign visual of hands surrounding a glowing silhouette of Africa with the line Hands that build. Dreams that unite."
+  },
+  {
+    "categoryId": "flyers",
+    "categoryLabel": "Flyers & campaigns",
+    "title": "Afri’Talent · Five-Day Bootcamp",
+    "image": "/assets/gallery/flyers/afritalent-bootcamp-promo.webp",
+    "alt": "Afri’Talent: Empowering Africa’s Creatives poster for a five-day bootcamp in August 2025, featuring 20 creative entrepreneurs and workshops, pitch sessions and regional peer exchange."
+  },
+  {
+    "categoryId": "flyers",
+    "categoryLabel": "Flyers & campaigns",
+    "title": "Independence Day · MadHouse",
+    "image": "/assets/gallery/flyers/independence-day-2025.webp",
+    "alt": "MadHouse Independence Day greeting with Nigerian green-and-white ribbons and a bridge in the background."
+  },
+  {
+    "categoryId": "flyers",
+    "categoryLabel": "Flyers & campaigns",
+    "title": "Reclaimed Beauty · Public Opening",
+    "image": "/assets/gallery/flyers/reclaimed-beauty-2026.webp",
+    "alt": "Public-opening poster for Reclaimed Beauty, an eighth solo exhibition by Dotun Popoola, June 12, 2026 at The Village by Tikera in Idu, Abuja."
+  },
+  {
     "categoryId": "presentations",
     "categoryLabel": "Presentation design",
     "title": "Bisx",

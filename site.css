@@ -233,6 +233,12 @@ img { max-width: 100%; }
 .project-art-image img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center; }
 .project-art-image picture { width: 100%; height: 100%; display: block; }
 .project-art-image picture img { object-position: center; }
+.project-art.project-art-image-hope,
+.project-art.project-art-image-heritage-digital-age { min-height: 0; aspect-ratio: 16 / 9; }
+.project-art-image-hope { background: #101013; }
+.project-art-image-hope img { object-fit: cover; }
+.project-art-image-heritage-digital-age { background: #21122f; }
+.project-art-image-heritage-digital-age img { object-fit: contain; background: #21122f; }
 .project-card-info { padding: 19px 19px 18px; }
 .project-partner-strip { min-height: 28px; margin-bottom: 11px; display: flex; align-items: center; gap: 5px; }
 .project-partner-mark { width: 58px; height: 28px; padding: 3px 5px; display: grid; place-items: center; overflow: hidden; border: 1px solid rgba(15, 15, 18, .08); border-radius: 5px; background: #f8f7f0; }
@@ -445,6 +451,17 @@ img { max-width: 100%; }
 .case-image-grid-in-context { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .case-image-grid-heritage { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .case-image-grid-heritage .case-image-card img { object-fit: contain; background: #21122f; }
+.case-image-grid-heritage-passes,
+.case-image-grid-heritage-profiles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.case-image-grid-heritage-passes .case-image-card img,
+.case-image-grid-heritage-profiles .case-image-card img { aspect-ratio: 4 / 5; object-fit: contain; background: #21122f; }
+.case-image-grid-heritage-lineups .case-image-card img,
+.case-image-grid-heritage-banners .case-image-card img { height: auto; aspect-ratio: auto; object-fit: contain; background: #21122f; }
+.case-image-grid-heritage-banners { grid-template-columns: 1fr; }
+.case-image-grid-heritage-branding .case-image-card img { aspect-ratio: 1; object-fit: contain; background: #21122f; }
+.case-image-grid-hope-applications { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.case-image-grid-hope-applications .case-image-card img { object-fit: contain; background: #17171a; }
+.case-image-hope-gathering img { aspect-ratio: 853 / 261; object-fit: contain; background: #17171a; }
 .case-image-card { min-width: 0; margin: 0; overflow: hidden; border: 1px solid rgba(255, 255, 255, .1); border-radius: 12px; background: #19191d; }
 .case-image-card img { width: 100%; aspect-ratio: 1.26; display: block; object-fit: cover; transition: transform .25s ease; }
 .case-image-card:hover img { transform: scale(1.025); }
@@ -636,6 +653,9 @@ img { max-width: 100%; }
   .project-card-info { padding-inline: 15px; }
   .project-card-meta { font-size: 7px; }
   .project-card-info > p { font-size: 11px; }
+  .case-image-grid-heritage-passes,
+  .case-image-grid-heritage-profiles,
+  .case-image-grid-hope-applications { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .fishbone-track { min-width: 1030px; }
   .case-visual { min-height: 355px; }
 }
@@ -677,6 +697,9 @@ img { max-width: 100%; }
   .gallery-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .case-hero-grid { min-height: 500px; grid-template-columns: minmax(0, .9fr) minmax(0, 1fr); gap: 28px; }
   .case-copy h1 { font-size: clamp(48px, 7vw, 70px); }
+  .case-image-grid-heritage-passes,
+  .case-image-grid-heritage-profiles,
+  .case-image-grid-hope-applications { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .case-visual { min-height: 300px; }
   .case-meta-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hope-programme-layout { grid-template-columns: 1fr; gap: 17px; }
@@ -735,7 +758,10 @@ img { max-width: 100%; }
   .project-grid { grid-template-columns: 1fr; gap: 14px; }
   .project-card { display: grid; grid-template-columns: minmax(0, .84fr) minmax(0, 1fr); align-items: stretch; }
   .project-art { min-height: 205px; aspect-ratio: auto; padding: 14px; }
+  .project-art.project-art-image-hope,
+  .project-art.project-art-image-heritage-digital-age { min-height: 205px; aspect-ratio: auto; }
   .project-art-image picture img { object-fit: contain; background: #21122f; }
+  .project-art-image-hope picture img { background: #101013; }
   .project-art-index { font-size: 7px; }
   .project-art-kicker { margin-top: 10px; font-size: 6px; }
   .project-art-wordmark { font-size: clamp(24px, 6.7vw, 35px); }
@@ -820,7 +846,8 @@ img { max-width: 100%; }
   .hope-milestone h3 { font-size: 14px; }
   .hope-milestone > p:not(.hope-milestone-date) { font-size: 9px; }
   .case-image-grid-hope-posters { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-  .case-image-grid-hope-context { grid-template-columns: minmax(0, 1.65fr) minmax(0, .9fr); gap: 10px; }
+  .case-image-grid-hope-context { grid-template-columns: 1fr; gap: 10px; }
+  .case-image-grid-heritage-lineups { grid-template-columns: 1fr; }
   .case-meta-strip { padding-block: 17px; gap: 17px 12px; }
   .case-meta-strip strong { font-size: 10px; }
   .case-body { padding-block: 58px; grid-template-columns: 1fr; gap: 20px; }

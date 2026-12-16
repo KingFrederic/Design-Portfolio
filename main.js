@@ -46,7 +46,7 @@ function projectCardMarkup(project) {
     ? `<div class="project-partner-strip" role="group" aria-label="Organization marks referenced for ${escapeHTML(project.title)}">${partnerLogos}</div>`
     : "";
   const artwork = project.coverImage
-    ? `<div class="project-art project-art-image" aria-hidden="true">${project.coverImageMobile ? `<picture><source media="(max-width: 680px)" srcset="${escapeHTML(project.coverImageMobile)}" /><img src="${escapeHTML(project.coverImage)}" alt="" loading="lazy" decoding="async" /></picture>` : `<img src="${escapeHTML(project.coverImage)}" alt="" loading="lazy" decoding="async" />`}</div>`
+    ? `<div class="project-art project-art-image project-art-image-${escapeHTML(project.id)}" aria-hidden="true">${project.coverImageMobile ? `<picture><source media="(max-width: 680px)" srcset="${escapeHTML(project.coverImageMobile)}" /><img src="${escapeHTML(project.coverImage)}" alt="" loading="lazy" decoding="async" /></picture>` : `<img src="${escapeHTML(project.coverImage)}" alt="" loading="lazy" decoding="async" />`}</div>`
     : `<div class="project-art project-art-${escapeHTML(project.id)}" aria-hidden="true">
       <span class="project-art-index">${escapeHTML(project.number)} <i>/ ${String(projects.length).padStart(2, "0")}</i></span>
       <span class="project-art-kicker">${escapeHTML(project.artTop)}</span>

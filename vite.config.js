@@ -18,6 +18,7 @@ export default defineConfig({
         afritalent: resolve(root, "projects/afritalent.html"),
         reimaginingHope: resolve(root, "projects/reimagining-hope.html"),
         moov: resolve(root, "projects/moov.html"),
+        heritageDigitalAge: resolve(root, "projects/heritage-digital-age.html"),
       },
     },
   },

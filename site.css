@@ -488,7 +488,7 @@ img { max-width: 100%; }
 .case-image-grid-heritage-passes,
 .case-image-grid-heritage-profiles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .case-image-grid-heritage-passes .case-image-card img,
-.case-image-grid-heritage-profiles .case-image-card img { aspect-ratio: 3 / 4; object-fit: contain; background: #21122f; }
+.case-image-grid-heritage-profiles .case-image-card img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: contain; background: #21122f; }
 .case-image-grid-heritage-lineups .case-image-card img,
 .case-image-grid-heritage-banners .case-image-card img { height: auto; aspect-ratio: auto; object-fit: contain; background: #21122f; }
 .case-image-grid-heritage-banners { grid-template-columns: 1fr; }

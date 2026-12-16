@@ -154,6 +154,7 @@ img { max-width: 100%; }
 .trusted-logo-group { margin: 0; padding: 0 clamp(14px, 2vw, 24px) 0 0; display: flex; align-items: center; flex: 0 0 auto; gap: clamp(14px, 2vw, 24px); list-style: none; }
 .trusted-logo-card { height: 78px; min-width: 150px; padding: 13px 22px; display: grid; flex: 0 0 auto; place-items: center; border: 1px solid rgba(20, 20, 24, .08); border-radius: 10px; background: #f8f8f5; box-shadow: 0 10px 30px rgba(0, 0, 0, .15); }
 .trusted-logo-card img { width: auto; max-width: 220px; max-height: 44px; display: block; object-fit: contain; }
+.trusted-logo-card-strip { border-color: rgba(255, 255, 255, .14); background: #101013; }
 .trusted-logo-card-strip img { max-width: min(74vw, 340px); max-height: 46px; }
 .trusted-marquee:hover .trusted-marquee-track, .trusted-marquee:focus-within .trusted-marquee-track { animation-play-state: paused; }
 @keyframes trusted-logo-scroll { to { transform: translateX(-50%); } }

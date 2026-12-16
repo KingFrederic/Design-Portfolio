@@ -1,12 +1,12 @@
 # Supplied visual archive: review and attribution notes
 
-The portfolio bundles 38 supplied design images in `public/assets/gallery/`, grouped into four local folders. This includes the earlier 30-file archive plus eight recent campaign and event visuals. Images are served locally; the gallery stays separate from named case studies where authorship or project context is not established.
+The portfolio bundles 58 supplied design images in `public/assets/gallery/`, grouped into four local folders. This includes the earlier 30-file archive, eight campaign and event visuals, and 20 newly supplied AfroAngle graphics. Images are served locally; the gallery stays separate from named case studies where authorship or project context is not established.
 
 | Local collection | What is documented | Portfolio treatment |
 |---|---|---|
 | `gallery/brochures/` | Seven image files; no project titles or individual creator credits established in the folder. | Supplied print samples; no authorship claim. |
-| `gallery/ebooks/` | Ten image files; project and individual creator not established. | Supplied publication samples; no authorship claim. |
-| `gallery/flyers/` | Fifteen image files: seven earlier samples plus eight recently supplied MadHouse, Tikera Africa and Afri’Talent campaign/event graphics. Individual creator credits were not included. | Supplied flyer and social campaign samples; titles describe visible content, without adding unverified authorship. |
+| `gallery/ebooks/` | Twenty-five image files, including 15 newly supplied AfroAngle editorial graphics; individual creator credits were not included. | Publication and editorial samples; titles and alt text describe visible content without adding an authorship claim. |
+| `gallery/flyers/` | Twenty image files: seven earlier samples, eight supplied MadHouse, Tikera Africa and Afri’Talent campaign/event graphics, and five AfroAngle promotional designs. Individual creator credits were not included. | Supplied flyer, book-promotion and campaign samples; titles describe visible content without adding unverified authorship. |
 | `gallery/presentations/` | Six image files; individual project and designer credit not established. | Supplied presentation samples; no authorship claim. |
 | `frederic-portrait-reference.webp` | Crop taken from the user-provided UI reference image for temporary layout use. | Replace with an original portrait before launch if this is not the intended photo. |
 
@@ -70,6 +70,35 @@ Eight user-supplied campaign and event images have been converted to WebP and ad
 | `reclaimed-beauty-2026.webp` | Reclaimed Beauty public-opening poster. |
 
 Titles and accessible descriptions summarize only details visible in the supplied artwork. Individual creator and photography credits were not included.
+
+## AfroAngle Works-gallery additions
+
+Twenty user-supplied AfroAngle JPGs were converted to local WebP display assets and added to the Works gallery with descriptive titles, alt text and category metadata. The five promotional designs are ordered before presentation and editorial work in the All Work display; the homepage feature set shows four flyers before one editorial selection. The “AfroAngle” name describes the visible source branding and does not establish individual authorship.
+
+| Asset | Gallery category | Artwork shown |
+|---|---|---|
+| `afroangle-welcome-december-2026.webp` | Flyer | December greeting with a decorated Christmas tree. |
+| `afroangle-welcome-november-2026.webp` | Flyer | November welcome graphic featuring a bronze statue. |
+| `afrilition-new-book-alert-2026.webp` | Flyer | New-book announcement for *Afrilition: 21st Century African Manifesto*. |
+| `afrilition-book-details-2026.webp` | Flyer | Book-promotion graphic with author, genre and description. |
+| `afrilition-author-launch-2026.webp` | Flyer | Adewale Ajadi author profile and book-launch details. |
+| `sahel-european-engagement.webp` | Editorial | Map-led graphic about European engagement in the Sahel. |
+| `waka-and-womanhood-50-years.webp` | Editorial | Salawa Abeni and Waka feature. |
+| `african-history-myth.webp` | Editorial | “Myth” card about African written history. |
+| `african-history-fact.webp` | Editorial | Companion “Fact” card about African written records. |
+| `soldier-young-leader-editorial.webp` | Editorial | Editorial cover asking whether a soldier is a symbol of a new political era. |
+| `gladys-west-did-you-know.webp` | Editorial | “Did You Know?” graphic about Gladys West. |
+| `gladys-west-profile.webp` | Editorial | Gladys West profile card about mathematical modelling and satellite data. |
+| `chimamanda-adichie-did-you-know.webp` | Editorial | Chimamanda Ngozi Adichie biography graphic. |
+| `chimamanda-adichie-feature.webp` | Editorial | Companion Chimamanda Ngozi Adichie feature. |
+| `things-fall-apart-book-spotlight.webp` | Editorial | Chinua Achebe’s *Things Fall Apart* book spotlight. |
+| `things-fall-apart-reading-note.webp` | Editorial | *Things Fall Apart* reading-guide card. |
+| `facts-about-nigeria-cover.webp` | Editorial | Cover for an AfroAngle Facts About Nigeria series. |
+| `nigeria-amalgamation-history.webp` | Editorial | History graphic about Nigeria’s 1914 amalgamation. |
+| `nigerian-flag-sun-icon.webp` | Editorial | Alternate Nigerian flag design with a red sun emblem. |
+| `nigeria-fourth-republic.webp` | Editorial | Infographic about Nigeria’s Fourth Republic. |
+
+See `content/gallery.js` for the exact titles, alt text and local paths. The supplied images do not include individual creator credits or publication permissions; confirm both before public launch.
 
 ## Afri’Talent visuals extracted from supplied files
 

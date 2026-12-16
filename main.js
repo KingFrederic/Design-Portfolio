@@ -77,19 +77,25 @@ function imageCategoryNumber(item) {
   return String(siblings.indexOf(item) + 1).padStart(2, "0");
 }
 
+function galleryItemTitle(item) {
+  const isOpaqueTitle = /^(?:[a-f0-9]{32}(?:\s+\d+)?|Image\s+\d+)$/i.test(item.title);
+  return isOpaqueTitle ? `Archive sample ${imageCategoryNumber(item)}` : item.title;
+}
+
 function renderHomeGallery() {
   const root = document.querySelector("#home-gallery");
   if (!root) return;
-  const selections = [
-    galleryItems.find((item) => item.categoryId === "flyers"),
-    galleryItems.find((item) => item.categoryId === "presentations"),
-    galleryItems.find((item) => item.categoryId === "ebooks"),
-    galleryItems.find((item) => item.categoryId === "brochures"),
-    galleryItems.filter((item) => item.categoryId === "flyers")[1],
-  ].filter(Boolean);
-  root.innerHTML = selections.map((item, index) => `<a class="home-work-card home-work-card-${index + 1}" href="/works.html" aria-label="Browse ${escapeHTML(item.categoryLabel)} archive samples">
+  const featuredTitles = [
+    "Afrilition · New Book Alert",
+    "Welcome to December · AfroAngle",
+    "Afri’Talent · Five-Day Bootcamp",
+    "PARASTASI · Performing Arts",
+    "EU–Sahel Re-engagement",
+  ];
+  const selections = featuredTitles.map((title) => galleryItems.find((item) => item.title === title)).filter(Boolean);
+  root.innerHTML = selections.map((item, index) => `<a class="home-work-card home-work-card-${index + 1}" href="/works.html" aria-label="View ${escapeHTML(galleryItemTitle(item))} in the Works gallery">
     <span class="home-work-image"><img src="${escapeHTML(item.image)}" alt="${escapeHTML(item.alt)}" loading="lazy" decoding="async" /><span class="home-work-open" aria-hidden="true">↗</span></span>
-    <span class="home-work-caption"><span>${escapeHTML(item.categoryLabel)}</span><strong>Archive sample ${imageCategoryNumber(item)}</strong></span>
+    <span class="home-work-caption"><span>${escapeHTML(item.categoryLabel)}</span><strong>${escapeHTML(galleryItemTitle(item))}</strong></span>
   </a>`).join("");
   observeReveals(root.querySelectorAll(".home-work-card"));
 }
@@ -120,12 +126,13 @@ function renderGallery() {
   const shown = shownGalleryItems();
   galleryGrid.innerHTML = shown.map((item) => {
     const itemIndex = galleryItems.indexOf(item);
+    const title = galleryItemTitle(item);
     return `<figure class="gallery-card reveal">
-      <button class="gallery-open" type="button" data-gallery-item="${itemIndex}" aria-label="Open ${escapeHTML(item.categoryLabel)} sample ${imageCategoryNumber(item)}">
+      <button class="gallery-open" type="button" data-gallery-item="${itemIndex}" aria-label="Open ${escapeHTML(title)}">
         <img src="${escapeHTML(item.image)}" alt="${escapeHTML(item.alt)}" loading="lazy" decoding="async" />
         <span class="gallery-open-label" aria-hidden="true">View larger <b>↗</b></span>
       </button>
-      <figcaption><span>${escapeHTML(item.categoryLabel)}</span><strong>Archive sample ${imageCategoryNumber(item)}</strong></figcaption>
+      <figcaption><span>${escapeHTML(item.categoryLabel)}</span><strong>${escapeHTML(title)}</strong></figcaption>
     </figure>`;
   }).join("");
   if (galleryCount) galleryCount.textContent = `${String(shown.length).padStart(2, "0")} ${shown.length === 1 ? "SAMPLE" : "SAMPLES"}`;
@@ -146,7 +153,7 @@ function showLightboxItem(index) {
   lightboxImage.src = item.image;
   lightboxImage.alt = item.alt;
   lightboxCategory.textContent = item.categoryLabel;
-  lightboxTitle.textContent = `Archive sample ${imageCategoryNumber(item)}`;
+  lightboxTitle.textContent = galleryItemTitle(item);
   const visible = shownGalleryItems();
   const position = visible.findIndex((candidate) => galleryItems.indexOf(candidate) === activeGalleryIndex) + 1;
   lightboxPosition.textContent = `${String(position).padStart(2, "0")} / ${String(visible.length).padStart(2, "0")}`;

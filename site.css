@@ -277,7 +277,7 @@ img { max-width: 100%; }
 .home-work-open { position: absolute; top: 11px; right: 11px; width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; color: var(--ink); background: var(--accent); font-size: 16px; opacity: 0; transform: translateY(4px); transition: opacity .18s ease, transform .18s ease; }
 .home-work-card:hover .home-work-open, .home-work-card:focus-visible .home-work-open { opacity: 1; transform: none; }
 .home-work-caption { display: flex; align-items: center; justify-content: space-between; gap: 9px; color: var(--muted-2); font-size: 8px; }
-.home-work-caption strong { color: var(--text); font-size: 9px; font-weight: 500; text-align: right; }
+.home-work-caption strong { min-width: 0; max-width: 68%; display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; color: var(--text); font-size: 9px; font-weight: 500; line-height: 1.35; text-align: right; }
 .archive-attribution { margin: 19px 0 0; color: var(--muted-2); font-size: 9px; line-height: 1.55; }
 
 /* Home — contact close */
@@ -344,7 +344,7 @@ img { max-width: 100%; }
 .gallery-card:hover .gallery-open-label, .gallery-open:focus-visible .gallery-open-label { opacity: 1; transform: none; }
 .gallery-card figcaption { min-height: 59px; padding: 10px 12px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .gallery-card figcaption span { color: var(--accent); font-size: 7px; font-weight: 700; letter-spacing: .1em; line-height: 1.35; text-transform: uppercase; }
-.gallery-card figcaption strong { color: #dfdfe2; font-size: 9px; font-weight: 500; text-align: right; }
+.gallery-card figcaption strong { min-width: 0; flex: 0 1 72%; display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; color: #dfdfe2; font-size: 9px; font-weight: 500; line-height: 1.35; text-align: right; }
 .archive-attribution-wide { margin-top: 24px; }
 .noscript-message { padding: 20px; border: 1px solid var(--line); color: var(--muted); }
 .noscript-message a { color: var(--accent); text-decoration: underline; }
@@ -785,7 +785,7 @@ img { max-width: 100%; }
   .home-work-card-4 { grid-column: span 3; grid-row: span 2; }
   .home-work-card-5 { grid-column: span 3; grid-row: span 2; }
   .home-work-caption { display: grid; gap: 1px; font-size: 7px; }
-  .home-work-caption strong { text-align: left; font-size: 8px; }
+  .home-work-caption strong { max-width: 100%; text-align: left; font-size: 8px; }
   .home-work-open { width: 25px; height: 25px; top: 7px; right: 7px; font-size: 13px; opacity: 1; transform: none; }
   .cta-section { min-height: 320px; padding: 57px 0 66px; }
   .cta-content h2 { font-size: clamp(35px, 9vw, 48px); }

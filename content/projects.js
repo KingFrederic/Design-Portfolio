@@ -1,5 +1,5 @@
-// Portfolio project summaries drawn from Frederic's supplied profile and local portfolio notes.
-// The covers rendered in the interface are typographic identifiers; they are not original campaign artwork.
+// Project details use Frederic's supplied profile and official organization pages.
+// Project covers are typographic identifiers, not original campaign artwork.
 export const projects = [
   {
     id: "afritalent",
@@ -7,7 +7,7 @@ export const projects = [
     title: "Afri’Talent Bootcamp",
     year: "2025",
     label: "Brand identity · Programme systems",
-    summary: "A connected visual system for a pan-African creative talent programme backed by the African Union, GIZ and Fit Africa.",
+    summary: "A connected visual system for a pan-African creative talent programme backed by the African Union, GIZ and FIT Africa.",
     role: "Design Director",
     context: "Programme spanning 12 African countries",
     href: "/projects/afritalent.html",
@@ -15,6 +15,11 @@ export const projects = [
     artTitle: "Afri’Talent",
     artBottom: "CREATIVE BOOTCAMP · 2025",
     artNote: "12 countries",
+    partners: [
+      { id: "au", name: "African Union", logo: "/assets/logos/african-union.webp", logoAlt: "African Union wordmark and emblem" },
+      { id: "fit", name: "FIT Africa", logo: "/assets/logos/fit-africa.webp", logoAlt: "FIT Africa mark" },
+      { id: "tikera", name: "Tikera Africa", logo: "/assets/logos/tikera-africa.png", logoAlt: "Tikera Africa wordmark" },
+    ],
   },
   {
     id: "hope",
@@ -30,6 +35,9 @@ export const projects = [
     artTitle: "Reimagining Hope",
     artBottom: "ART RESIDENCY · LAGOS",
     artNote: "Identity system",
+    // The currently published ministry seal is shown only on the case-study page,
+    // with an explicit note that it is not verified as the historical 2024 mark.
+    partners: [],
   },
   {
     id: "moov",
@@ -45,5 +53,6 @@ export const projects = [
     artTitle: "moov",
     artBottom: "BRAND SYSTEM · 2022—24",
     artNote: "Move with purpose",
+    partners: [],
   },
 ];

@@ -11,6 +11,7 @@ export const projects = [
     role: "Design Director",
     context: "Programme spanning 12 African countries",
     href: "/projects/afritalent.html",
+    coverImage: "/assets/projects/afritalent/bootcamp-room.webp",
     artTop: "AU · GIZ · FIT AFRICA",
     artTitle: "Afri’Talent",
     artBottom: "CREATIVE BOOTCAMP · 2025",

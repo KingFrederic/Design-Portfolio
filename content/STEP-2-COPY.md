@@ -30,4 +30,4 @@ Reimagining Hope now uses all four supplied campaign posters and every distinct 
 
 ## Design archive and portrait
 
-Fifty-eight supplied WebP samples are served locally under `public/assets/gallery/`, including 20 AfroAngle works: five flyer and promotional designs plus 15 editorial graphics. Folder grouping does not establish individual authorship or project linkage. Confirm publication permission and creator credits before launch. The homepage portrait is a temporary crop from the user-provided design reference; replace it with an original portrait if the crop is not the intended photograph.
+Sixty-three supplied WebP samples are served locally under `public/assets/gallery/`, including 20 AfroAngle works and five additional event, poster and magazine-cover designs. Folder grouping does not establish individual authorship or project linkage. Confirm publication permission and creator credits before launch. The homepage portrait is a temporary crop from the user-provided design reference; replace it with an original portrait if the crop is not the intended photograph.

@@ -10,6 +10,20 @@ export const galleryItems = [
   {
     "categoryId": "flyers",
     "categoryLabel": "Flyers & campaigns",
+    "title": "Your Move · Strategy Over Power",
+    "image": "/assets/gallery/flyers/your-move-chess-campaign.webp",
+    "alt": "Chess campaign poster centered on a rook against a yellow sun and black-and-white landscape. Text reads Your Move, Strategy Over Power and Checkmate starts with a single move; the artwork lists 25 August 2025."
+  },
+  {
+    "categoryId": "flyers",
+    "categoryLabel": "Flyers & campaigns",
+    "title": "Afro Club Fridays · 20 December 2024",
+    "image": "/assets/gallery/flyers/afro-club-fridays-2024.webp",
+    "alt": "Afro Club event flyer for 20 December 2024, featuring a close-up portrait in round glasses beside oversized vertical Fridays typography and space for host, DJ and hype-man details."
+  },
+  {
+    "categoryId": "flyers",
+    "categoryLabel": "Flyers & campaigns",
     "title": "Welcome to December · AfroAngle",
     "image": "/assets/gallery/flyers/afroangle-welcome-december-2026.webp",
     "alt": "AfroAngle December welcome graphic with a Santa hat and decorated Christmas tree, welcoming viewers to the final month of the year."
@@ -191,6 +205,13 @@ export const galleryItems = [
   },
   {
     "categoryId": "ebooks",
+    "categoryLabel": "Editorial",
+    "title": "JULY · The Hidden Icon",
+    "image": "/assets/gallery/ebooks/july-the-hidden-icon-cover.webp",
+    "alt": "Cover design for JULY, issue 07.2026, titled The Hidden Icon. A woman wearing red sunglasses is partially framed by dark teal fabric; the cover includes the line Capture Your Confidence and lists fashion, art, photography, culture and beauty."
+  },
+  {
+    "categoryId": "ebooks",
     "categoryLabel": "Ebooks & publications",
     "title": "EU–Sahel Re-engagement",
     "image": "/assets/gallery/ebooks/sahel-european-engagement.webp",
@@ -363,6 +384,20 @@ export const galleryItems = [
     "title": "Fe445C695Db989A67096B770E041Bcb7",
     "image": "/assets/gallery/ebooks/fe445c695db989a67096b770e041bcb7.webp",
     "alt": "Design archive image, Ebooks & publications; file title Fe445C695Db989A67096B770E041Bcb7. Individual creator credit is unconfirmed."
+  },
+  {
+    "categoryId": "brochures",
+    "categoryLabel": "Print & posters",
+    "title": "Escape · You Were Made for More",
+    "image": "/assets/gallery/brochures/escape-you-were-made-for-more.webp",
+    "alt": "Inspirational illustrated poster with a vintage sleeper train moving through a mountain meadow, an astronaut holding a lantern on top, birds in the sky and large Escape typography."
+  },
+  {
+    "categoryId": "brochures",
+    "categoryLabel": "Print & posters",
+    "title": "RMD · King, Master, Warrior",
+    "image": "/assets/gallery/brochures/rmd-king-master-warrior.webp",
+    "alt": "Monochrome portrait poster of Chief Richard Mofe-Damijo, labeled RMD and described with the phrases King, Master, Warrior and Man, Myth, Legend."
   },
   {
     "categoryId": "brochures",

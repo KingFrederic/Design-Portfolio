@@ -86,11 +86,11 @@ function renderHomeGallery() {
   const root = document.querySelector("#home-gallery");
   if (!root) return;
   const featuredTitles = [
-    "Afrilition · New Book Alert",
-    "Welcome to December · AfroAngle",
-    "Afri’Talent · Five-Day Bootcamp",
-    "PARASTASI · Performing Arts",
-    "EU–Sahel Re-engagement",
+    "Your Move · Strategy Over Power",
+    "Afro Club Fridays · 20 December 2024",
+    "Escape · You Were Made for More",
+    "RMD · King, Master, Warrior",
+    "JULY · The Hidden Icon",
   ];
   const selections = featuredTitles.map((title) => galleryItems.find((item) => item.title === title)).filter(Boolean);
   root.innerHTML = selections.map((item, index) => `<a class="home-work-card home-work-card-${index + 1}" href="/works.html" aria-label="View ${escapeHTML(galleryItemTitle(item))} in the Works gallery">

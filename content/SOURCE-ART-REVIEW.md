@@ -10,7 +10,11 @@ The portfolio bundles 38 supplied design images in `public/assets/gallery/`, gro
 | `gallery/presentations/` | Six image files; individual project and designer credit not established. | Supplied presentation samples; no authorship claim. |
 | `frederic-portrait-reference.webp` | Crop taken from the user-provided UI reference image for temporary layout use. | Replace with an original portrait before launch if this is not the intended photo. |
 
-Reimagining Hope and Moov still use custom typographic case-study covers, not project deliverable images. Afri’Talent now uses the user-supplied bootcamp poster and selected visuals extracted from its project board. Confirm publication rights and add individual photography/creator credits where known before public launch.
+Reimagining Hope still uses a custom typographic case-study cover; the user-supplied Moov presentation is now reproduced page by page on its case study. Afri’Talent now uses the user-supplied bootcamp poster and selected visuals extracted from its project board. Confirm publication rights and add individual photography/creator credits where known before public launch.
+
+## Moov project presentation
+
+The user supplied `Design Portfolio-1-compressed.pdf`, a 54-page, 16:9 portfolio presentation. All pages are rendered in their original order as optimized 1281×720 WebP images in `public/assets/projects/moov/scroll/` (`page-01.webp` through `page-54.webp`). Pages 01–04 are the deck’s opening portfolio/profile context, page 05 introduces the Moov design brief, and pages 06–54 show the identity and its brand, packaging, merchandise, campaign, digital and marketing applications. The Moov case page presents every page with a numbered caption, descriptive alt text and chapter navigation. The supplied brief names Frédéric Idowu as the creative; no launch outcomes or additional project metrics are inferred.
 
 ## Recent works-gallery additions
 

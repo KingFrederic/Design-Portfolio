@@ -1,12 +1,12 @@
 # Supplied visual archive: review and attribution notes
 
-The portfolio bundles 58 supplied design images in `public/assets/gallery/`, grouped into four local folders. This includes the earlier 30-file archive, eight campaign and event visuals, and 20 newly supplied AfroAngle graphics. Images are served locally; the gallery stays separate from named case studies where authorship or project context is not established.
+The portfolio bundles 63 supplied design images in `public/assets/gallery/`, grouped into four local folders. This includes the earlier 30-file archive, eight campaign and event visuals, 20 AfroAngle graphics, and five additional poster, magazine-cover and event-promotion designs. Images are served locally; the gallery stays separate from named case studies where authorship or project context is not established.
 
 | Local collection | What is documented | Portfolio treatment |
 |---|---|---|
-| `gallery/brochures/` | Seven image files; no project titles or individual creator credits established in the folder. | Supplied print samples; no authorship claim. |
-| `gallery/ebooks/` | Twenty-five image files, including 15 newly supplied AfroAngle editorial graphics; individual creator credits were not included. | Publication and editorial samples; titles and alt text describe visible content without adding an authorship claim. |
-| `gallery/flyers/` | Twenty image files: seven earlier samples, eight supplied MadHouse, Tikera Africa and Afri’Talent campaign/event graphics, and five AfroAngle promotional designs. Individual creator credits were not included. | Supplied flyer, book-promotion and campaign samples; titles describe visible content without adding unverified authorship. |
+| `gallery/brochures/` | Nine image files; includes two newly supplied poster designs. Individual creator credits were not included. | Supplied print and poster samples; no authorship claim. |
+| `gallery/ebooks/` | Twenty-six image files, including 15 AfroAngle editorial graphics and one newly supplied magazine-cover concept. Individual creator credits were not included. | Publication and editorial samples; titles and alt text describe visible content without adding an authorship claim. |
+| `gallery/flyers/` | Twenty-two image files: seven earlier samples, eight supplied MadHouse, Tikera Africa and Afri’Talent campaign/event graphics, five AfroAngle promotional designs, and two additional campaign flyers. Individual creator credits were not included. | Supplied flyer, book-promotion and campaign samples; titles describe visible content without adding unverified authorship. |
 | `gallery/presentations/` | Six image files; individual project and designer credit not established. | Supplied presentation samples; no authorship claim. |
 | `frederic-portrait-reference.webp` | Crop taken from the user-provided UI reference image for temporary layout use. | Replace with an original portrait before launch if this is not the intended photo. |
 
@@ -73,7 +73,7 @@ Titles and accessible descriptions summarize only details visible in the supplie
 
 ## AfroAngle Works-gallery additions
 
-Twenty user-supplied AfroAngle JPGs were converted to local WebP display assets and added to the Works gallery with descriptive titles, alt text and category metadata. The five promotional designs are ordered before presentation and editorial work in the All Work display; the homepage feature set shows four flyers before one editorial selection. The “AfroAngle” name describes the visible source branding and does not establish individual authorship.
+Twenty user-supplied AfroAngle JPGs were converted to local WebP display assets and added to the Works gallery with descriptive titles, alt text and category metadata. The five promotional designs are ordered before presentation and editorial work in the All Work display. The current homepage feature set leads with two campaign flyers, then two poster designs and a magazine cover. The “AfroAngle” name describes the visible source branding and does not establish individual authorship.
 
 | Asset | Gallery category | Artwork shown |
 |---|---|---|
@@ -99,6 +99,22 @@ Twenty user-supplied AfroAngle JPGs were converted to local WebP display assets 
 | `nigeria-fourth-republic.webp` | Editorial | Infographic about Nigeria’s Fourth Republic. |
 
 See `content/gallery.js` for the exact titles, alt text and local paths. The supplied images do not include individual creator credits or publication permissions; confirm both before public launch.
+
+## Additional poster, magazine and event designs
+
+Five supplied JPGs were converted to local WebP assets and added to Works with descriptive titles, alt text and category metadata. The two campaign flyers lead the All Work sequence, ahead of editorial work; the homepage selection features these promotions alongside the print posters and magazine cover. Individual authorship, project linkage and publication permissions are not established by the files.
+
+| Asset | Gallery category | Artwork shown |
+|---|---|---|
+| `your-move-chess-campaign.webp` | Flyer | Chess campaign poster with “Your Move · Strategy Over Power” copy and an August 25, 2025 date. |
+| `afro-club-fridays-2024.webp` | Flyer | Afro Club Fridays event flyer for 20 December 2024. |
+| `escape-you-were-made-for-more.webp` | Print & posters | Inspirational poster of a sleeper train crossing a flower-filled mountain landscape. |
+| `rmd-king-master-warrior.webp` | Print & posters | RMD portrait poster with the phrases “King, Master, Warrior” and “Man, Myth, Legend.” |
+| `july-the-hidden-icon-cover.webp` | Editorial | JULY issue 07.2026 magazine-cover design, “The Hidden Icon.” |
+
+## Homepage hero contact and figures
+
+The hero email link uses the existing contact address in `contact.html`. The `12+` countries and `50+` monthly design assets figures refer to the profile-reported Tikera Africa role; the five-nation expedition refers to the profile-reported AfroAngle role. These career figures are supplied-profile claims, not independently audited metrics; reconfirm them before public launch.
 
 ## Afri’Talent visuals extracted from supplied files
 

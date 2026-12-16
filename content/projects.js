@@ -1,5 +1,4 @@
-// Project details use Frederic's supplied profile and source documents, alongside official organization pages.
-// Use supplied cover artwork when available, with typographic covers as a fallback.
+// Flagship project cards for the home page. Summaries name the work, role and programme directly.
 export const projects = [
   {
     id: "afritalent",
@@ -55,6 +54,24 @@ export const projects = [
     artTitle: "moov",
     artBottom: "BRAND SYSTEM · 2022—24",
     artNote: "Move with purpose",
+    partners: [],
+  },
+  {
+    id: "heritage-digital-age",
+    number: "04",
+    title: "Africa Cultural Heritage in the Digital Age Symposium",
+    year: "2025",
+    label: "Cultural heritage · Event communications",
+    summary: "Visual identity and event communications for the British Council’s West African edition, created in collaboration with Tikera Africa.",
+    role: "Design & Communications Consultant",
+    context: "British Council · Tikera Africa",
+    href: "/projects/heritage-digital-age.html",
+    coverImage: "/assets/projects/heritage-digital-age/speaker-lineup.webp",
+    coverImageMobile: "/assets/projects/heritage-digital-age/symposium-poster.webp",
+    artTop: "BRITISH COUNCIL · TIKERA AFRICA",
+    artTitle: "Cultural Heritage",
+    artBottom: "SYMPOSIUM · WEST AFRICAN EDITION",
+    artNote: "Culture & technology",
     partners: [],
   },
 ];

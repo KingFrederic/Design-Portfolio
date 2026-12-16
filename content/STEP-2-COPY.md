@@ -1,18 +1,28 @@
-# Portfolio content guide
+# Portfolio copy and attribution notes
 
-The live page copy is in `index.html`; the three source-listed case records are in `content/projects.js`. The local gallery categories and image captions are in `content/gallery.js`. New gallery artwork should be stored in `public/assets/gallery/<category>/` as an optimized WebP and given an honest alt label. The gallery filters and embeds these files directly; it does not expose source-folder links or external image URLs.
+The active site copy is in the root HTML pages and `projects/*.html`. Featured-card summaries are in `content/projects.js`; the archive records and display categories are in `content/gallery.js`.
 
-## Attribution rules
+## Profile and experience
 
-- **Reimagining Hope Residency:** the source describes a six-week Lagos residency and Open Studio; its report's programme figures are not design KPIs. The portfolio role, date, individual scope, and assets still need reconciliation.
-- **Afri’Talent Bootcamp:** the portfolio describes a Design Director role, and the supplied source describes a 2025, five-day bootcamp with 12-country scope. Individual asset attribution and a process record are not in the supplied files.
-- **Moov:** the portfolio describes the brand project, brief, role, and a range of applications. Original project artwork, date confirmation, and project-specific outcomes were not supplied. The combined Moov/FBUX engagement figure is not used as a Moov result.
-- **Design archive:** 30 supplied images appear as locally stored samples across Brochures, Ebooks & publications, Flyers & campaigns, and Presentation design. They remain separate from the named project list unless a project and individual credit can be verified.
+Career titles, dates and descriptions are based on Frédéric’s public profile (`about.html` on the supplied site). The site presents the roles listed there:
 
-## Facts still to confirm
+- Dec 2025–present — Communications & Media Technology Director, AfroAngle.
+- Feb–Oct 2025 — Senior Graphics Designer / Design Lead, Tikera Africa.
+- 2025 — Design Director, Afri’Talent Bootcamp.
+- 2024 — Graphics Design Director, Reimagining Hope Residency.
+- 2022–2024 — Senior Graphics Designer, FBUX Consulting & Project Moov.
+- 2017–present — Creative Lead, Claren Davis Media.
 
-Reconcile the Hope and Afri’Talent dates, roles, individual deliverables, and credits. Confirm whether Moov was client work or a concept and supply the original assets if available. Confirm permission and creator attribution for the archive images before public launch. Add Frederic’s own process notes and takeaways where he wants a fuller case study; the current case view marks missing evidence instead of inventing it.
+The role descriptions and scope are profile-reported. In particular, the profile describes Tikera work across 12+ African countries and 50+ monthly design assets, and an AfroAngle five-country field expedition. Verify these claims and any needed phrasing before publication.
 
-## Contact and profile
+## Case-study boundaries
 
-The page uses the supplied email and résumé PDF already in `public/`. Booking is by email; no calendar URL is supplied. External social and source links are omitted in favor of local navigation and text-only source/credit notes. The About section omits education, language fluency, and employment dates while source profiles need reconciliation. Tool names are labeled as listed in the supplied portfolio.
+- **Afri’Talent Bootcamp:** profile describes a 2025 continental programme backed by AU, GIZ and Fit Africa, with 12-country scope and design systems for programme documents, workbooks, signage, merchandise and digital creatives. Original asset-level credits were not supplied.
+- **Reimagining Hope Residency:** current profile lists a 2024 Graphics Design Director role and identity / campaign scope for the Federal Ministry of Art, Culture & Creative Economy. Earlier local notes describe the related six-week Lagos residency and Open Studio in 2025 and flag individual credits for reconciliation. Confirm the date and personal deliverables against original records.
+- **Moov:** profile/portfolio notes describe a 2022–2024 engagement associated with FBUX Consulting, covering a fitness and nutrition brand direction for a Francophone Africa launch. The combined Moov/FBUX engagement metric is not attributed to Moov.
+
+Case-study artwork in the site is typographic page decoration. The local archive did not contain project-matched deliverable images, so archive samples are not assigned to the named case studies.
+
+## Design archive and portrait
+
+Thirty supplied WebP samples are served locally under `public/assets/gallery/`. Folder grouping does not establish individual authorship or project linkage. Confirm publication permission and creator credits before launch. The homepage portrait is a temporary crop from the user-provided design reference; replace it with an original portrait if the crop is not the intended photograph.

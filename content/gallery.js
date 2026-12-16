@@ -1,9 +1,9 @@
 export const galleryCategories = [
-  { id: "all", label: "All designs" },
-  { id: "brochures", label: "Brochures" },
-  { id: "ebooks", label: "Ebooks & publications" },
-  { id: "flyers", label: "Flyers & campaigns" },
-  { id: "presentations", label: "Presentation design" },
+  { id: "all", label: "All work" },
+  { id: "flyers", label: "Flyers & ad creatives" },
+  { id: "presentations", label: "Decks & mockups" },
+  { id: "ebooks", label: "Editorial" },
+  { id: "brochures", label: "Print & others" },
 ];
 
 export const galleryItems = [

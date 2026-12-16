@@ -20,7 +20,7 @@ Vite binds to `0.0.0.0` for live previews. Build the static site with `npm run b
 - `/projects/heritage-digital-age.html` — British Council Africa Cultural Heritage in the Digital Age Symposium, West African Edition.
 - `/works.html` — filterable gallery and image lightbox for the design archive.
 - `/about.html` — designer profile and professional experience.
-- `/contact.html` — email, LinkedIn and résumé links.
+- `/contact.html` — phone and email contact links, LinkedIn and résumé.
 - `/portfolio-a.html` and `/portfolio-b.html` — preserved portfolio PDFs.
 
 ## Project structure

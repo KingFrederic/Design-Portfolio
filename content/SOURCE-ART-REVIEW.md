@@ -115,7 +115,7 @@ Five supplied JPGs were converted to local WebP assets and added to Works with d
 
 ## Homepage hero contact and figures
 
-The hero email link uses the existing contact address in `contact.html`. The `12+` countries and `50+` monthly design assets figures refer to the profile-reported Tikera Africa role; the five-nation expedition refers to the profile-reported AfroAngle role. These career figures are supplied-profile claims, not independently audited metrics; reconfirm them before public launch.
+The homepage hero links to the user-provided email and phone contacts, which are also available on the contact page. The `12+` countries and `50+` monthly design assets figures refer to the profile-reported Tikera Africa role; the five-nation expedition refers to the profile-reported AfroAngle role. These career figures are supplied-profile claims, not independently audited metrics; reconfirm them before public launch.
 
 ## Afri’Talent visuals extracted from supplied files
 

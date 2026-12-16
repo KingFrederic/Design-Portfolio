@@ -1,16 +1,33 @@
 # Supplied visual archive: review and attribution notes
 
-The portfolio bundles 30 supplied design images in `public/assets/gallery/`, grouped into four local folders. Images are served locally. The gallery stays separate from named case studies where authorship or project context is not established.
+The portfolio bundles 38 supplied design images in `public/assets/gallery/`, grouped into four local folders. This includes the earlier 30-file archive plus eight recent campaign and event visuals. Images are served locally; the gallery stays separate from named case studies where authorship or project context is not established.
 
 | Local collection | What is documented | Portfolio treatment |
 |---|---|---|
 | `gallery/brochures/` | Seven image files; no project titles or individual creator credits established in the folder. | Supplied print samples; no authorship claim. |
 | `gallery/ebooks/` | Ten image files; project and individual creator not established. | Supplied publication samples; no authorship claim. |
-| `gallery/flyers/` | Seven image files; project and individual creator not established. | Supplied flyer samples; no authorship claim. |
+| `gallery/flyers/` | Fifteen image files: seven earlier samples plus eight recently supplied MadHouse, Tikera Africa and Afri’Talent campaign/event graphics. Individual creator credits were not included. | Supplied flyer and social campaign samples; titles describe visible content, without adding unverified authorship. |
 | `gallery/presentations/` | Six image files; individual project and designer credit not established. | Supplied presentation samples; no authorship claim. |
 | `frederic-portrait-reference.webp` | Crop taken from the user-provided UI reference image for temporary layout use. | Replace with an original portrait before launch if this is not the intended photo. |
 
 Reimagining Hope and Moov still use custom typographic case-study covers, not project deliverable images. Afri’Talent now uses the user-supplied bootcamp poster and selected visuals extracted from its project board. Confirm publication rights and add individual photography/creator credits where known before public launch.
+
+## Recent works-gallery additions
+
+Eight user-supplied campaign and event images have been converted to WebP and added under `public/assets/gallery/flyers/`:
+
+| Asset | Artwork shown |
+|---|---|
+| `eid-al-kabir-2025.webp` | MadHouse Eid al-Kabir greeting. |
+| `creative-economy-summit-speaker.webp` | Bayo Omoboriowo speaker feature for an Africa creative-economy summit. |
+| `parastasi-2025.webp` | PARASTASI performing-arts event poster. |
+| `democracy-day-2025.webp` | MadHouse Democracy Day greeting. |
+| `africa-reimagined.webp` | “Hands that build. Dreams that unite.” campaign visual. |
+| `afritalent-bootcamp-promo.webp` | Afri’Talent five-day bootcamp promotion. |
+| `independence-day-2025.webp` | MadHouse Independence Day greeting. |
+| `reclaimed-beauty-2026.webp` | Reclaimed Beauty public-opening poster. |
+
+Titles and accessible descriptions summarize only details visible in the supplied artwork. Individual creator and photography credits were not included.
 
 ## Afri’Talent visuals extracted from supplied files
 

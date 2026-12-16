@@ -4,7 +4,7 @@ export const projects = [
     id: "afritalent",
     number: "01",
     title: "Afri’Talent Bootcamp",
-    year: "2025",
+    year: "August 2025",
     label: "Brand identity · Programme systems",
     summary: "A connected visual system for a pan-African creative talent programme backed by the African Union, GIZ and FIT Africa.",
     role: "Design Director",
@@ -25,7 +25,7 @@ export const projects = [
     id: "hope",
     number: "02",
     title: "Reimagining Hope Residency",
-    year: "2024 identity · 2025 programme",
+    year: "April 2025",
     label: "Cultural identity · Campaign",
     summary: "A visual identity and campaign system for a national art residency announced by Nigeria’s Federal Ministry of Art, Culture & Creative Economy.",
     role: "Graphics Design Director",
@@ -38,7 +38,7 @@ export const projects = [
     artBottom: "ART RESIDENCY · LAGOS",
     artNote: "Identity system",
     // The currently published ministry seal is shown only on the case-study page,
-    // with an explicit note that it is not verified as the historical 2024 mark.
+    // with an explicit note that it is not verified as the residency's original mark.
     partners: [],
   },
   {
@@ -62,7 +62,7 @@ export const projects = [
     id: "heritage-digital-age",
     number: "04",
     title: "Africa Cultural Heritage in the Digital Age Symposium",
-    year: "2025",
+    year: "December 2025",
     label: "Cultural heritage · Event communications",
     summary: "Visual identity and event communications for the British Council’s West African edition, created in collaboration with Tikera Africa.",
     role: "Design & Communications Consultant",

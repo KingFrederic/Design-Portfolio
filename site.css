@@ -172,6 +172,9 @@ img { max-width: 100%; }
 .hero-copy h1 span { color: var(--accent); }
 .hero-role { margin: 0; color: #f2f2ee; font-size: clamp(14px, 1.55vw, 17px); font-weight: 500; line-height: 1.6; }
 .hero-role i { padding-inline: 4px; color: var(--accent); font-style: normal; }
+.bilingual-callout { width: fit-content; max-width: 100%; margin: 12px 0 0; padding: 8px 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; border: 1px solid rgba(255, 211, 41, .38); border-radius: 5px; color: var(--text); background: rgba(255, 211, 41, .07); font-size: 12px; font-weight: 600; line-height: 1.25; }
+.bilingual-callout strong { color: var(--accent); font-weight: 700; }
+.bilingual-callout span { color: #f4f4f0; }
 .hero-intro { max-width: 440px; margin: 16px 0 0; color: #bcbcc0; font-size: 15px; line-height: 1.75; }
 .hero-actions { margin-top: 27px; display: flex; flex-wrap: wrap; align-items: center; gap: 20px; }
 .hero-contact-link { min-width: 0; min-height: 46px; display: inline-flex; align-items: center; gap: 9px; color: #e8e8e6; transition: color .18s ease; }

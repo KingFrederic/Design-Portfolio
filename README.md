@@ -33,6 +33,7 @@ Vite binds to `0.0.0.0` for live previews. Build the static site with `npm run b
 - `content/gallery.js` — design archive records and categories.
 - `public/assets/gallery/` — locally hosted WebP design samples.
 - `public/assets/projects/heritage-digital-age/` — six optimized WebP exports from the British Council symposium PDFs.
+- `public/assets/projects/reimagining-hope/` — supplied 2025 campaign posters and selected venue, gathering and identity-application visuals for the Reimagining Hope case study.
 - `public/assets/frederic-portrait-reference.webp` — temporary portrait crop from the portfolio interface reference; replace it with an original portrait before public launch.
 - `public/assets/fonts/` — local fonts and license files.
 - `public/assets/portfolios/` — preserved Portfolio A and Portfolio B PDFs and previews.
@@ -42,4 +43,4 @@ Vite binds to `0.0.0.0` for live previews. Build the static site with `npm run b
 
 Case studies use available project records, portfolio details and linked organization or programme pages. The British Council case study uses visuals extracted from the two symposium PDFs. Its flyer provides the Lagos edition’s date, time and venue. Online research links the British Council’s official Culture Grows and Heritage in the Digital Age pages with The Lagos Review’s report on the Lagos event; keep the West African edition distinct from the July 2025 Nairobi symposium.
 
-The Reimagining Hope case study carries a 2024 project date, while public coverage places the residency programme in 2025. Confirm the identity-work period, ministry name and historical logo before launch. Confirm archive permissions and individual creator credits. The portrait crop is temporary and should be replaced with the designer’s original photo.
+The Reimagining Hope case study separates its portfolio-listed 2024 identity-work date from public programme materials dated 2025. Pulse and The Guardian reported a four-week launch plan; the supplied portfolio publication and May post-event coverage describe six weeks, so the case study leaves duration unresolved and attributes participant and artwork figures to the launch announcement. Its posters keep the invitation-only Open Studio distinct from the scheduled Public Viewing. Confirm the exact identity-work period, historical client name and logo, image reuse permissions and individual photography credits before public launch. The portrait crop is temporary and should be replaced with the designer’s original photo.

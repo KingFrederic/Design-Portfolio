@@ -406,12 +406,9 @@ img { max-width: 100%; }
 .afri-cover-count small { margin-top: 5px; font-size: 7px; letter-spacing: .12em; }
 .cover-baseline { padding-top: 10px; border-top: 1px solid rgba(27, 23, 16, .55); font-size: 8px; font-weight: 700; letter-spacing: .15em; }
 .afri-cover-ring { position: absolute !important; z-index: 0 !important; top: 16%; right: 12%; width: 240px; height: 240px; border: 1px solid rgba(255, 255, 255, .32); border-radius: 50%; box-shadow: 0 0 0 24px rgba(255, 255, 255, .08), 0 0 0 48px rgba(255, 255, 255, .04); }
-.case-visual-hope { color: #fbf1dc; background: radial-gradient(circle at 80% 38%, rgba(245, 205, 132, .58), transparent 24%), linear-gradient(138deg, #2d203d, #6b3d77 55%, #b76867); }
-.hope-sun { position: absolute !important; top: 22%; right: 17%; width: 134px; height: 134px; border-radius: 50%; background: linear-gradient(140deg, #f5d28c, #c67a5d); box-shadow: 0 0 0 20px rgba(244, 213, 160, .1), 0 0 0 41px rgba(244, 213, 160, .055); }
-.hope-cover-title { max-width: 83%; margin-block: auto; font-size: clamp(44px, 6vw, 78px); font-weight: 700; line-height: .87; letter-spacing: -.08em; }
-.hope-cover-title em { color: #f1c575; font: 400 italic clamp(50px, 7vw, 92px)/.9 var(--display); }
-.hope-cover-label { padding-top: 10px; border-top: 1px solid currentColor; font-size: 8px; font-weight: 700; letter-spacing: .14em; }
-.hope-curve { position: absolute !important; right: -6%; bottom: -48%; width: 80%; aspect-ratio: 1; border: 1px solid rgba(246, 210, 148, .7); border-radius: 50%; box-shadow: 0 0 0 22px rgba(246, 210, 148, .06), 0 0 0 46px rgba(246, 210, 148, .04); }
+.case-visual.case-visual-hope { min-height: 0; aspect-ratio: 16 / 9; margin: 0; padding: 0; display: block; background: #0b0b0d; }
+.case-visual.case-visual-hope::before, .case-visual.case-visual-hope::after { display: none; }
+.case-visual.case-visual-hope img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center; }
 .visual-disclaimer { margin: 8px 0 0; color: var(--muted-2); font-size: 8px; line-height: 1.45; }
 .case-meta-strip { margin-top: 0; margin-bottom: 0; padding-block: 22px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; border-block: 1px solid var(--line); }
 .case-meta-strip div { display: grid; align-content: start; gap: 6px; }
@@ -454,7 +451,40 @@ img { max-width: 100%; }
 .case-image-product img { padding: 8px; object-fit: contain; background: #f3f2ed; }
 .case-image-documentary img { aspect-ratio: 1.43; }
 .case-image-card figcaption { min-height: 39px; padding: 11px 12px; color: #ededee; font-size: 9px; font-weight: 600; line-height: 1.35; }
+
+/* Reimagining Hope — sourced programme context and campaign images */
+.hope-programme-section { padding-block: clamp(58px, 8vw, 100px); border-block: 1px solid rgba(255, 255, 255, .07); background: linear-gradient(115deg, #151519, #1c1718); }
+.hope-programme-header { max-width: 760px; margin-bottom: 37px; }
+.hope-programme-header h2 { margin: 13px 0; color: var(--text); font-size: clamp(43px, 6vw, 68px); line-height: .98; letter-spacing: -.07em; }
+.hope-programme-header h2 em { color: #edbd79; font-style: normal; }
+.hope-programme-header > p:last-child { max-width: 620px; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
+.hope-programme-layout { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); align-items: start; gap: clamp(20px, 4vw, 54px); }
+.hope-programme-context { padding: 21px 22px; border: 1px solid rgba(255, 255, 255, .11); border-radius: 14px; background: rgba(10, 10, 12, .42); }
+.hope-programme-context > p:not(.eyebrow) { margin: 0; color: #c4c4c8; font-size: 11px; line-height: 1.75; }
+.hope-duration-note { margin-top: 17px; padding: 12px 0 0 14px; border-top: 1px solid var(--line); border-left: 2px solid #edbd79; }
+.hope-duration-note strong { display: block; margin-bottom: 4px; color: #edbd79; font-size: 9px; letter-spacing: .04em; }
+.hope-duration-note p { margin: 0; color: var(--muted); font-size: 10px; line-height: 1.65; }
+.hope-source-links { margin-top: 15px; padding-top: 12px; display: grid; justify-items: start; gap: 7px; border-top: 1px solid var(--line); }
+.hope-source-links a { color: #e5e5e7; font-size: 9px; line-height: 1.5; transition: color .18s ease; }
+.hope-source-links a span { padding-left: 4px; color: #edbd79; }
+.hope-source-links a:hover { color: #edbd79; }
+.hope-milestone-grid { margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; list-style: none; }
+.hope-milestone { min-width: 0; min-height: 200px; padding: 17px; display: flex; flex-direction: column; align-items: flex-start; border: 1px solid rgba(255, 255, 255, .11); border-radius: 13px; background: #111114; }
+.hope-milestone-date { margin: 0 0 12px; color: #edbd79; font-size: 8px; font-weight: 700; line-height: 1.4; letter-spacing: .1em; }
+.hope-milestone h3 { margin: 0 0 7px; color: #f1f1f2; font-size: 16px; line-height: 1.2; letter-spacing: -.035em; }
+.hope-milestone > p:not(.hope-milestone-date) { margin: 0 0 14px; color: #bdbdc1; font-size: 10px; line-height: 1.58; }
+.hope-milestone-status { margin-top: auto; padding: 5px 7px; display: inline-flex; align-items: center; border: 1px solid rgba(237, 189, 121, .38); border-radius: 99px; color: #edbd79; font-size: 7px; font-weight: 700; line-height: 1.3; letter-spacing: .06em; }
+.hope-milestone-status.is-invitation { border-color: rgba(255, 255, 255, .28); color: #e8e8e9; }
+.hope-milestone-status.is-public { border-color: rgba(244, 91, 38, .5); color: #ff8b64; }
+.case-image-grid-hope-posters { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.case-image-grid-hope-posters .case-image-card { background: #08090b; }
+.case-image-grid-hope-posters .case-image-card img { aspect-ratio: .94; object-fit: contain; background: #08090b; }
+.case-image-grid-hope-context { grid-template-columns: minmax(0, 1.65fr) minmax(0, .9fr); align-items: start; }
+.case-image-grid-hope-context .case-image-card { align-self: start; }
+.case-image-hope-gathering img { aspect-ratio: 3.27 / 1; object-fit: cover; }
 .case-source-note { padding-block: 23px; display: flex; align-items: flex-start; gap: 14px; color: var(--muted-2); }
+.case-source-note > div { display: grid; gap: 8px; }
+.case-source-note p strong { color: #dedee0; font-weight: 600; }
 .note-mark { width: 20px; height: 20px; flex: 0 0 auto; display: grid; place-items: center; border: 1px solid rgba(255, 211, 41, .5); border-radius: 50%; color: var(--accent); font-size: 10px; }
 .case-source-note p { max-width: 800px; margin: 0; font-size: 9px; line-height: 1.7; }
 .moov-deck-section { padding-block: clamp(62px, 8vw, 100px); border-top: 1px solid rgba(255, 255, 255, .07); background: #111114; }
@@ -649,6 +679,8 @@ img { max-width: 100%; }
   .case-copy h1 { font-size: clamp(48px, 7vw, 70px); }
   .case-visual { min-height: 300px; }
   .case-meta-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hope-programme-layout { grid-template-columns: 1fr; gap: 17px; }
+  .case-image-grid-hope-posters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .experience-item { grid-template-columns: 130px minmax(0, 1fr); }
   .experience-tag { grid-column: 2; justify-self: start; }
   .about-hero { min-height: 500px; }
@@ -777,10 +809,18 @@ img { max-width: 100%; }
   .afri-cover-count { width: 71px; height: 71px; top: 27%; right: 7%; font-size: 23px; }
   .afri-cover-count small { font-size: 6px; }
   .afri-cover-ring { width: 170px; height: 170px; right: 10%; }
-  .hope-cover-title { font-size: clamp(43px, 11vw, 63px); }
-  .hope-cover-title em { font-size: clamp(50px, 14vw, 76px); }
-  .hope-sun { width: 98px; height: 98px; }
   .visual-disclaimer { font-size: 7px; }
+  .hope-programme-section { padding-block: 58px; }
+  .hope-programme-header { margin-bottom: 28px; }
+  .hope-programme-header h2 { font-size: clamp(43px, 12vw, 59px); }
+  .hope-programme-layout { grid-template-columns: 1fr; gap: 17px; }
+  .hope-programme-context { padding: 17px; }
+  .hope-milestone-grid { gap: 9px; }
+  .hope-milestone { min-height: 190px; padding: 14px; }
+  .hope-milestone h3 { font-size: 14px; }
+  .hope-milestone > p:not(.hope-milestone-date) { font-size: 9px; }
+  .case-image-grid-hope-posters { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .case-image-grid-hope-context { grid-template-columns: minmax(0, 1.65fr) minmax(0, .9fr); gap: 10px; }
   .case-meta-strip { padding-block: 17px; gap: 17px 12px; }
   .case-meta-strip strong { font-size: 10px; }
   .case-body { padding-block: 58px; grid-template-columns: 1fr; gap: 20px; }
@@ -841,6 +881,10 @@ img { max-width: 100%; }
   .contact-spark-two { top: 6%; right: 1%; }
   .contact-bottom { padding-block: 45px 67px; grid-template-columns: 1fr; gap: 17px; }
   .contact-bottom > div:last-child p { font-size: 11px; }
+}
+
+@media (max-width: 520px) {
+  .hope-milestone-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 380px) {

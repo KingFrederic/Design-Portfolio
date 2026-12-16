@@ -10,7 +10,23 @@ The portfolio bundles 38 supplied design images in `public/assets/gallery/`, gro
 | `gallery/presentations/` | Six image files; individual project and designer credit not established. | Supplied presentation samples; no authorship claim. |
 | `frederic-portrait-reference.webp` | Crop taken from the user-provided UI reference image for temporary layout use. | Replace with an original portrait before launch if this is not the intended photo. |
 
-Reimagining Hope still uses a custom typographic case-study cover; the user-supplied Moov presentation is now reproduced page by page on its case study. Afri’Talent now uses the user-supplied bootcamp poster and selected visuals extracted from its project board. Confirm publication rights and add individual photography/creator credits where known before public launch.
+Reimagining Hope now uses authentic campaign artwork and selected identity imagery from newly supplied project files. The user-supplied Moov presentation is reproduced page by page on its case study; Afri’Talent uses its supplied bootcamp poster and selected project-board visuals. Confirm publication rights and add individual photography/creator credits where known before public launch.
+
+## Reimagining Hope visuals supplied for the case study
+
+The user supplied four campaign JPGs and `reimaginig hope residency -compressed.pdf` (one page, a tall project board). The original campaign posters are converted to WebP without cropping. Selected project-board photographs and mockups are also converted to WebP. The case page keeps the May Open Studio invitation and Public Viewing schedule separate and labels the former as invitation-only.
+
+| Local asset | Supplied source |
+|---|---|
+| `public-viewing.webp` | `IMG_2314.jpg` — Public Viewing poster; 19–30 May 2025, Monday/Wednesday/Friday, 12–3 PM WAT. |
+| `open-studio-invitation.webp` | `IMG_2315.jpg` — May 2025 Open Studio invitation; “Strictly by invitation.” |
+| `call-for-applications.webp` | `IMG_2316.jpg` — call poster listing 22 January–15 February 2025. |
+| `portfolio-webinar.webp` | `IMG_2317.jpg` — “Beyond Talent” webinar poster, 7 March 2025. |
+| `venue-identity.webp` | Project-board photo of a large Reimagining Hope event wall in a venue; used in the case-study hero. |
+| `residency-gathering.webp` | Project-board panorama of a group in front of the branded event wall. |
+| `participant-lanyard.webp` | Project-board participant lanyard mockup. |
+
+The uploaded materials do not identify individual photographers or confirm reuse permissions. No additional programme outcomes are inferred from the mockups or posters.
 
 ## Moov project presentation
 

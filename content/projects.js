@@ -1,5 +1,5 @@
-// Project details use Frederic's supplied profile and official organization pages.
-// Project covers are typographic identifiers, not original campaign artwork.
+// Project details use Frederic's supplied profile and source documents, alongside official organization pages.
+// Use supplied cover artwork when available, with typographic covers as a fallback.
 export const projects = [
   {
     id: "afritalent",
@@ -50,6 +50,7 @@ export const projects = [
     role: "Senior Graphics Designer",
     context: "FBUX Consulting & Project Moov",
     href: "/projects/moov.html",
+    coverImage: "/assets/projects/moov/scroll/page-01.webp",
     artTop: "FITNESS · NUTRITION · VITALITY",
     artTitle: "moov",
     artBottom: "BRAND SYSTEM · 2022—24",

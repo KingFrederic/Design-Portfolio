@@ -10,11 +10,11 @@ The portfolio bundles 38 supplied design images in `public/assets/gallery/`, gro
 | `gallery/presentations/` | Six image files; individual project and designer credit not established. | Supplied presentation samples; no authorship claim. |
 | `frederic-portrait-reference.webp` | Crop taken from the user-provided UI reference image for temporary layout use. | Replace with an original portrait before launch if this is not the intended photo. |
 
-Reimagining Hope now uses authentic campaign artwork and selected identity imagery from newly supplied project files. The user-supplied Moov presentation is reproduced page by page on its case study; Afri’Talent uses its supplied bootcamp poster and selected project-board visuals. Confirm publication rights and add individual photography/creator credits where known before public launch.
+Reimagining Hope now uses all four supplied campaign posters and every distinct visual application from its project board. The British Council case study represents all 35 pages from the two supplied symposium PDFs, including individual speaker/performer cards and banner variations. The user-supplied Moov presentation is reproduced page by page on its case study; Afri’Talent uses its supplied bootcamp poster and selected project-board visuals. Confirm publication rights and add individual photography/creator credits where known before public launch.
 
 ## Reimagining Hope visuals supplied for the case study
 
-The user supplied four campaign JPGs and `reimaginig hope residency -compressed.pdf` (one page, a tall project board). The original campaign posters are converted to WebP without cropping. Selected project-board photographs and mockups are also converted to WebP. The case page keeps the May Open Studio invitation and Public Viewing schedule separate and labels the former as invitation-only.
+The user supplied four campaign JPGs and `reimaginig hope residency -compressed.pdf` (one page, a tall project board). The original posters are converted to WebP without cropping. All distinct project-board photographs, publication views and identity-application mockups are extracted to WebP and shown on the case-study page. The repeated T-shirt mockup appears once; small logo, portrait and interface fragments are not presented as project deliverables. The case page keeps the May Open Studio invitation and Public Viewing schedule separate and labels the former as invitation-only.
 
 | Local asset | Supplied source |
 |---|---|
@@ -22,11 +22,33 @@ The user supplied four campaign JPGs and `reimaginig hope residency -compressed.
 | `open-studio-invitation.webp` | `IMG_2315.jpg` — May 2025 Open Studio invitation; “Strictly by invitation.” |
 | `call-for-applications.webp` | `IMG_2316.jpg` — call poster listing 22 January–15 February 2025. |
 | `portfolio-webinar.webp` | `IMG_2317.jpg` — “Beyond Talent” webinar poster, 7 March 2025. |
-| `venue-identity.webp` | Project-board photo of a large Reimagining Hope event wall in a venue; used in the case-study hero. |
+| `venue-identity.webp` | Project-board photo of a large Reimagining Hope event wall in a venue; used in the case-study hero and desktop project tile. |
 | `residency-gathering.webp` | Project-board panorama of a group in front of the branded event wall. |
-| `participant-lanyard.webp` | Project-board participant lanyard mockup. |
+| `participant-lanyard.webp`, `participant-lanyard-reverse.webp` | Two orientations of the project-board participant-lanyard mockup. |
+| `residency-publication-mockup.webp`, `residency-publication-spread.webp` | Project-board cover mockup and interior spread of the residency publication. |
+| `water-bottle-mockups.webp`, `branded-pen.webp`, `branded-cap.webp` | Project-board merchandise application mockups. |
+| `name-badge-mockup.webp`, `branded-tote.webp`, `branded-tshirt.webp` | Project-board name badge, tote and apparel application mockups. |
 
-The uploaded materials do not identify individual photographers or confirm reuse permissions. No additional programme outcomes are inferred from the mockups or posters.
+The uploaded materials do not identify individual photographers or confirm reuse permissions. Mockups are presented as design applications, not as independently verified programme outcomes.
+
+## British Council symposium visuals supplied for the case study
+
+The user supplied `British council .pdf` (30 pages) and `british council 2.pdf` (five pages). All 35 distinct PDF pages are represented once on the British Council case-study page: the hero poster, attendee and role passes, 17 individual speaker/moderator/host/performer cards, lineup compositions, banner and pattern variations, partner lockup, edition banner and tote mockup. The 29 newly exported pages are optimized WebP files; the six existing event assets are retained. Page artwork has meaningful alt text and source-aware captions, and the images remain lazy-loaded below the case-study hero.
+
+| PDF pages | Local asset(s) | Visual represented |
+|---|---|---|
+| `British council .pdf`, p. 1 | `symposium-poster.webp` | West African Edition event poster; displayed in the case-study hero. |
+| p. 2–5 | `attendee-pass.webp`, `speaker-pass.webp`, `vendor-pass.webp`, `volunteer-pass.webp` | Four attendee and production passes. |
+| p. 6–18 | `profile-*.webp` (13 named cards) | Individual speaker, moderator and host profile cards. |
+| p. 19–22 | `profile-*.webp` (four named cards) | Individual performer profile cards. |
+| p. 23–24 | `speaker-lineup.webp`, `performer-lineup.webp` | Collective speaker and performer lineups. |
+| p. 25–27 | `speaker-performer-banner.webp`, `repeating-pattern-backdrop.webp`, `speaker-performer-banner-alternate.webp` | Wide-format lineup banners and patterned backdrop. |
+| p. 28–30 | `edition-banner.webp`, `co-branded-lockup.webp`, `branded-tote.webp` | West African edition banner, partner lockup and tote mockup. |
+| `british council 2.pdf`, p. 1 and p. 3 | `speaker-lineup-wide-variant-a.webp`, `speaker-lineup-wide-variant-b.webp` | Additional wide lineup variations. |
+| p. 2 | `uk-kenya-season-2025-banner.webp` | Related UK/Kenya Season 2025 banner; shown as supplied, not attributed to the Lagos West African edition. |
+| p. 4–5 | `performer-lineup-wide-banner.webp`, `speaker-lineup-wide-variant-c.webp` | Alternative performer and speaker lineup compositions. |
+
+The PDFs show role titles and names as provided in the artwork. Individual portrait credits and reuse permissions were not supplied; the case page does not imply those are independently verified. The supplied UK/Kenya banner is explicitly distinguished from the Lagos event.
 
 ## Moov project presentation
 

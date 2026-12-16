@@ -10,7 +10,20 @@ The portfolio bundles 30 supplied design images in `public/assets/gallery/`, gro
 | `gallery/presentations/` | Six image files; individual project and designer credit not established. | Supplied presentation samples; no authorship claim. |
 | `frederic-portrait-reference.webp` | Crop taken from the user-provided UI reference image for temporary layout use. | Replace with an original portrait before launch if this is not the intended photo. |
 
-The case-study page covers are custom typographic markers made for the website, not project deliverable images. Confirm permission to publish the archive content and add individual credits where known before public launch.
+Reimagining Hope and Moov still use custom typographic case-study covers, not project deliverable images. Afri’Talent now uses the user-supplied bootcamp poster and selected visuals extracted from its project board. Confirm publication rights and add individual photography/creator credits where known before public launch.
+
+## Afri’Talent visuals extracted from supplied files
+
+The user supplied `IMG_2313.jpg` (the August 2025 bootcamp poster) and `AU.pdf` (a one-page visual board). The local assets below are extracted from those sources; the PDF photos/mockups were converted to WebP for delivery. The poster crop trims the screenshot controls along the bottom while retaining its campaign content and date.
+
+| Local asset(s) | Source content |
+|---|---|
+| `public/assets/projects/afritalent/bootcamp-poster.webp` | Supplied poster screenshot, with lower screen controls cropped away. |
+| `t-shirt.webp`, `water-bottle.webp`, `notepad.webp`, `pen.webp`, `tote-bag.webp`, `roll-up-banner.webp` | Branded merchandise and roll-up mockups embedded in `AU.pdf`. |
+| `bootcamp-room.webp`, `cohort-photo.webp`, `workshop-session.webp`, `workbook-in-use.webp` | Room setup, cohort/group photo, workshop moment and participant-material image embedded in `AU.pdf`. |
+| `giz-logo-white.png` | White GIZ mark extracted from the supplied project board. It is presented as supplied, not treated as an independently downloaded current brand file. |
+
+The provided source files do not include individual photo/creator credits. Confirm publication rights and add credits where available before public launch.
 
 ## Organization marks shown on homepage and case-study pages
 
@@ -21,7 +34,7 @@ These small marks provide sourced organization context; they are not Frederic’
 | `public/assets/logos/african-union.webp` | African Union symbols page: <https://au.int/en/about/symbols>. Wordmark/emblem raster, whitespace-trimmed and resized for web. | The AU page identifies the emblem as its primary symbol for official communications. |
 | `public/assets/logos/fit-africa.webp` | FIT Africa About page: <https://fitafrica.org/about/>. Official-site FIT Africa logo image, kept as supplied. | The AU Afri’Talent launch announcement names FIT Africa as a partner. |
 | `public/assets/logos/tikera-africa.png` | Tikera Africa official logo asset: <https://tikeraafrica.org/wp-content/uploads/2024/05/Tikera-Arfica-Logo.svg>. Raster preview cropped/resized for web. | The AU Afri’Talent launch announcement names Tikera Africa as a partner; 2025 press coverage also identifies MADhouse by Tikera Africa in connection with Reimagining Hope. Replace with the direct official SVG if it becomes accessible and passes visual review. |
-| GIZ text reference (no local logo asset) | The case study links to GIZ’s official site. Official logo guidance: <https://www.giz.de/cdc/en/html/59568.html> and <https://www.giz.de/cdc/en/html/59600.html>. | The Corporate Design Center download is not accessible without sign-in. GIZ says its standard company-name logo is required, must remain unmodified, and specifies variants for certain co-brand situations. A 2013 Wikimedia preview was reviewed but is deliberately not shipped; use an approved official file if one becomes available. GIZ’s specific Afri’Talent role is profile-reported, not confirmed by the AU launch announcement. |
+| `public/assets/projects/afritalent/giz-logo-white.png` | White GIZ mark extracted from the user-supplied Afri’Talent project board. Official guidance: <https://www.giz.de/cdc/en/html/59568.html> and <https://www.giz.de/cdc/en/html/59600.html>. | Not downloaded from GIZ’s Corporate Design Center, which requires sign-in. The file is presented unmodified as it appears in the supplied project board; GIZ’s specific programme role remains profile-reported, not confirmed by the AU launch announcement. |
 | `public/assets/logos/fmactce.png` | Current ministry image from the official site: <https://www.fmacce.gov.ng/themes/fmacce/assets/images/resources/MINISTRY_OF_ART.png>. Trimmed/resized for web. Ministry history: <https://www.fmacce.gov.ng/about-fmacce>. | Current seal for the post-merger Federal Ministry of Art, Culture, Tourism and the Creative Economy; not verified as the logo used for Reimagining Hope. It appears only with an explicit historical-use caveat. |
 
-The GIZ image-search result is kept only in ignored research scratch and is not a production asset. The case study uses a plain text GIZ reference until an official current file can be obtained and reviewed. No logos are combined into a recreated campaign lockup.
+The older 2013 GIZ image-search result remains only in ignored research scratch and is not used. The case page uses the white mark extracted from the user-supplied project board without recoloring or combining it into a new campaign lockup.

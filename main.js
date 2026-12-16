@@ -45,15 +45,18 @@ function projectCardMarkup(project) {
   const partnerStrip = partnerLogos
     ? `<div class="project-partner-strip" role="group" aria-label="Organization marks referenced for ${escapeHTML(project.title)}">${partnerLogos}</div>`
     : "";
-  return `<a class="project-card reveal" href="${escapeHTML(project.href)}" aria-label="Open ${escapeHTML(project.title)} project page">
-    <div class="project-art project-art-${escapeHTML(project.id)}" aria-hidden="true">
+  const artwork = project.coverImage
+    ? `<div class="project-art project-art-image" aria-hidden="true"><img src="${escapeHTML(project.coverImage)}" alt="" loading="lazy" decoding="async" /></div>`
+    : `<div class="project-art project-art-${escapeHTML(project.id)}" aria-hidden="true">
       <span class="project-art-index">${escapeHTML(project.number)} <i>/ 03</i></span>
       <span class="project-art-kicker">${escapeHTML(project.artTop)}</span>
       <span class="project-art-wordmark">${escapeHTML(project.artTitle)}</span>
       <span class="project-art-note">${escapeHTML(project.artNote)}</span>
       <span class="project-art-footer">${escapeHTML(project.artBottom)}</span>
       <span class="project-art-shape"></span>
-    </div>
+    </div>`;
+  return `<a class="project-card reveal" href="${escapeHTML(project.href)}" aria-label="Open ${escapeHTML(project.title)} project page">
+    ${artwork}
     <div class="project-card-info">
       ${partnerStrip}
       <div class="project-card-meta"><span>${escapeHTML(project.year)}</span><span>${escapeHTML(project.label)}</span></div>

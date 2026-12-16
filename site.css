@@ -143,6 +143,21 @@ img { max-width: 100%; }
 .button-outline { border-color: rgba(255, 211, 41, .62); color: var(--accent); background: transparent; }
 .button-outline:hover { color: var(--ink); border-color: var(--accent); background: var(--accent); }
 
+/* Home — trusted collaborators */
+.trusted-section { padding-block: clamp(42px, 5vw, 66px) clamp(46px, 5.5vw, 74px); overflow: hidden; border-block: 1px solid rgba(255, 255, 255, .075); background: linear-gradient(115deg, rgba(255, 211, 41, .035), transparent 48%), #111114; }
+.trusted-heading { margin-bottom: 25px; display: flex; align-items: end; justify-content: space-between; gap: 36px; }
+.trusted-heading h2 { margin: 10px 0 0; color: var(--text); font: 700 clamp(34px, 4.4vw, 49px)/.98 var(--display); letter-spacing: -.065em; }
+.trusted-heading h2 em { color: var(--accent); font-style: normal; }
+.trusted-intro { max-width: 400px; margin: 0 0 4px; color: var(--muted); font-size: 13px; line-height: 1.75; }
+.trusted-marquee { position: relative; width: 100%; overflow: hidden; padding: 3px 0 5px clamp(18px, 2.5vw, 34px); -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); }
+.trusted-marquee-track { width: max-content; display: flex; animation: trusted-logo-scroll 42s linear infinite; }
+.trusted-logo-group { margin: 0; padding: 0 clamp(14px, 2vw, 24px) 0 0; display: flex; align-items: center; flex: 0 0 auto; gap: clamp(14px, 2vw, 24px); list-style: none; }
+.trusted-logo-card { height: 78px; min-width: 150px; padding: 13px 22px; display: grid; flex: 0 0 auto; place-items: center; border: 1px solid rgba(20, 20, 24, .08); border-radius: 10px; background: #f8f8f5; box-shadow: 0 10px 30px rgba(0, 0, 0, .15); }
+.trusted-logo-card img { width: auto; max-width: 220px; max-height: 44px; display: block; object-fit: contain; }
+.trusted-logo-card-strip img { max-width: min(74vw, 340px); max-height: 46px; }
+.trusted-marquee:hover .trusted-marquee-track, .trusted-marquee:focus-within .trusted-marquee-track { animation-play-state: paused; }
+@keyframes trusted-logo-scroll { to { transform: translateX(-50%); } }
+
 /* Home — hero */
 .hero-section { position: relative; min-height: min(820px, calc(100svh - 78px)); overflow: hidden; background: radial-gradient(ellipse at 67% 45%, rgba(44, 41, 28, .16), transparent 39%), var(--bg); }
 .hero-inner { position: relative; z-index: 2; min-height: min(735px, calc(100svh - 90px)); padding-top: clamp(42px, 5.5vw, 76px); padding-bottom: 86px; display: grid; grid-template-columns: minmax(0, 1.06fr) minmax(375px, .94fr); align-items: center; gap: clamp(24px, 5vw, 74px); }
@@ -657,6 +672,10 @@ img { max-width: 100%; }
 .has-motion .reveal.is-visible { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  .trusted-marquee { padding-left: 0; -webkit-mask-image: none; mask-image: none; }
+  .trusted-marquee-track { width: 100%; animation: none !important; transform: none !important; }
+  .trusted-logo-group[aria-hidden="true"] { display: none; }
+  .trusted-logo-group:not([aria-hidden="true"]) { width: 100%; padding-inline: var(--gutter); flex-wrap: wrap; justify-content: center; }
 }
 
 @media (max-width: 1100px) {
@@ -736,6 +755,15 @@ img { max-width: 100%; }
   .header-cta { min-height: 33px; padding-inline: 11px; gap: 6px; font-size: 9px; }
   .header-cta span { font-size: 13px; }
   .section-pad { padding-block: 69px; }
+  .trusted-section { padding-block: 38px 46px; }
+  .trusted-heading { margin-bottom: 20px; display: grid; gap: 10px; }
+  .trusted-heading h2 { font-size: clamp(35px, 10vw, 48px); }
+  .trusted-intro { max-width: 460px; font-size: 12px; }
+  .trusted-marquee { padding-left: 22px; }
+  .trusted-logo-group { gap: 12px; padding-right: 12px; }
+  .trusted-logo-card { height: 68px; min-width: 132px; padding: 10px 16px; }
+  .trusted-logo-card img { max-width: 185px; max-height: 38px; }
+  .trusted-logo-card-strip img { max-width: min(74vw, 300px); max-height: 38px; }
   .section-heading, .glimpse-head { display: grid; align-items: start; gap: 21px; margin-bottom: 32px; }
   .section-heading h2, .glimpse-head h2, .about-intro h2, .practice-heading h2, .scope-heading h2, .archive-bottom h2, .contact-bottom h2 { font-size: clamp(42px, 12vw, 59px); }
   .section-intro { max-width: 440px; margin: 0; font-size: 13px; }

@@ -34,6 +34,7 @@ Vite binds to `0.0.0.0` for live previews. Build the static site with `npm run b
 - `public/assets/gallery/` — locally hosted WebP design samples.
 - `public/assets/projects/heritage-digital-age/` — 35 optimized WebP visuals representing all pages from the two supplied British Council PDFs, including passes, individual profiles, lineups, banners, partner marks and merchandise.
 - `public/assets/projects/reimagining-hope/` — 16 optimized WebP visuals: four supplied 2025 campaign posters and all distinct venue, gathering, publication and identity-application visuals from the Reimagining Hope project board.
+- `public/assets/trusted-brands/` — user-provided partner logo assets used in the looping homepage trust strip.
 - `public/assets/frederic-idowu-portrait.webp` — the user-provided portrait, optimized as WebP and used on the homepage and About page.
 - `public/assets/fonts/` — local fonts and license files.
 - `public/assets/portfolios/` — preserved Portfolio A and Portfolio B PDFs and previews.

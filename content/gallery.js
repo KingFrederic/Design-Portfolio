@@ -61,49 +61,49 @@ export const galleryItems = [
     "categoryLabel": "Flyers & campaigns",
     "title": "Image 3785",
     "image": "/assets/gallery/flyers/img-3785.webp",
-    "alt": "Design archive image, Flyers & campaigns; file title Image 3785. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Flyers & campaigns; file title Image 3785."
   },
   {
     "categoryId": "flyers",
     "categoryLabel": "Flyers & campaigns",
     "title": "Image 3786",
     "image": "/assets/gallery/flyers/img-3786.webp",
-    "alt": "Design archive image, Flyers & campaigns; file title Image 3786. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Flyers & campaigns; file title Image 3786."
   },
   {
     "categoryId": "flyers",
     "categoryLabel": "Flyers & campaigns",
     "title": "Image 3787",
     "image": "/assets/gallery/flyers/img-3787.webp",
-    "alt": "Design archive image, Flyers & campaigns; file title Image 3787. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Flyers & campaigns; file title Image 3787."
   },
   {
     "categoryId": "flyers",
     "categoryLabel": "Flyers & campaigns",
     "title": "Image 3788",
     "image": "/assets/gallery/flyers/img-3788.webp",
-    "alt": "Design archive image, Flyers & campaigns; file title Image 3788. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Flyers & campaigns; file title Image 3788."
   },
   {
     "categoryId": "flyers",
     "categoryLabel": "Flyers & campaigns",
     "title": "Image 3789",
     "image": "/assets/gallery/flyers/img-3789.webp",
-    "alt": "Design archive image, Flyers & campaigns; file title Image 3789. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Flyers & campaigns; file title Image 3789."
   },
   {
     "categoryId": "flyers",
     "categoryLabel": "Flyers & campaigns",
     "title": "Image 3790",
     "image": "/assets/gallery/flyers/img-3790.webp",
-    "alt": "Design archive image, Flyers & campaigns; file title Image 3790. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Flyers & campaigns; file title Image 3790."
   },
   {
     "categoryId": "flyers",
     "categoryLabel": "Flyers & campaigns",
     "title": "Image 3791",
     "image": "/assets/gallery/flyers/img-3791.webp",
-    "alt": "Design archive image, Flyers & campaigns; file title Image 3791. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Flyers & campaigns; file title Image 3791."
   },
   {
     "categoryId": "flyers",
@@ -166,42 +166,42 @@ export const galleryItems = [
     "categoryLabel": "Presentation design",
     "title": "Bisx",
     "image": "/assets/gallery/presentations/bisx.webp",
-    "alt": "Design archive image, Presentation design; file title Bisx. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Presentation design; file title Bisx."
   },
   {
     "categoryId": "presentations",
     "categoryLabel": "Presentation design",
     "title": "Business Template",
     "image": "/assets/gallery/presentations/business-template.webp",
-    "alt": "Design archive image, Presentation design; file title Business Template. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Presentation design; file title Business Template."
   },
   {
     "categoryId": "presentations",
     "categoryLabel": "Presentation design",
     "title": "Cleoo",
     "image": "/assets/gallery/presentations/cleoo.webp",
-    "alt": "Design archive image, Presentation design; file title Cleoo. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Presentation design; file title Cleoo."
   },
   {
     "categoryId": "presentations",
     "categoryLabel": "Presentation design",
     "title": "Commerce",
     "image": "/assets/gallery/presentations/commerce.webp",
-    "alt": "Design archive image, Presentation design; file title Commerce. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Presentation design; file title Commerce."
   },
   {
     "categoryId": "presentations",
     "categoryLabel": "Presentation design",
     "title": "Glory",
     "image": "/assets/gallery/presentations/glory.webp",
-    "alt": "Design archive image, Presentation design; file title Glory. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Presentation design; file title Glory."
   },
   {
     "categoryId": "presentations",
     "categoryLabel": "Presentation design",
-    "title": "Montesorri",
+    "title": "Montessori",
     "image": "/assets/gallery/presentations/montesorri.webp",
-    "alt": "Design archive image, Presentation design; file title Montesorri. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Presentation design; file title Montessori."
   },
   {
     "categoryId": "ebooks",
@@ -320,70 +320,70 @@ export const galleryItems = [
     "categoryLabel": "Ebooks & publications",
     "title": "0B8096235B03791Fda612F07B254Ef43",
     "image": "/assets/gallery/ebooks/0b8096235b03791fda612f07b254ef43.webp",
-    "alt": "Design archive image, Ebooks & publications; file title 0B8096235B03791Fda612F07B254Ef43. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Ebooks & publications; file title 0B8096235B03791Fda612F07B254Ef43."
   },
   {
     "categoryId": "ebooks",
     "categoryLabel": "Ebooks & publications",
     "title": "0Dda15F82923171714C303Abec614Baf",
     "image": "/assets/gallery/ebooks/0dda15f82923171714c303abec614baf.webp",
-    "alt": "Design archive image, Ebooks & publications; file title 0Dda15F82923171714C303Abec614Baf. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Ebooks & publications; file title 0Dda15F82923171714C303Abec614Baf."
   },
   {
     "categoryId": "ebooks",
     "categoryLabel": "Ebooks & publications",
     "title": "643C4E65Fe783C66C6E4020Dd0446D0F",
     "image": "/assets/gallery/ebooks/643c4e65fe783c66c6e4020dd0446d0f.webp",
-    "alt": "Design archive image, Ebooks & publications; file title 643C4E65Fe783C66C6E4020Dd0446D0F. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Ebooks & publications; file title 643C4E65Fe783C66C6E4020Dd0446D0F."
   },
   {
     "categoryId": "ebooks",
     "categoryLabel": "Ebooks & publications",
     "title": "Bea342C6F9Cc600B12Ac5787Cfa6Fecb",
     "image": "/assets/gallery/ebooks/bea342c6f9cc600b12ac5787cfa6fecb.webp",
-    "alt": "Design archive image, Ebooks & publications; file title Bea342C6F9Cc600B12Ac5787Cfa6Fecb. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Ebooks & publications; file title Bea342C6F9Cc600B12Ac5787Cfa6Fecb."
   },
   {
     "categoryId": "ebooks",
     "categoryLabel": "Ebooks & publications",
     "title": "C79B7402331Ad3515C75999781045282",
     "image": "/assets/gallery/ebooks/c79b7402331ad3515c75999781045282.webp",
-    "alt": "Design archive image, Ebooks & publications; file title C79B7402331Ad3515C75999781045282. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Ebooks & publications; file title C79B7402331Ad3515C75999781045282."
   },
   {
     "categoryId": "ebooks",
     "categoryLabel": "Ebooks & publications",
     "title": "Cc361Ed654E35D9A467D0E24D2E785Eb 1",
     "image": "/assets/gallery/ebooks/cc361ed654e35d9a467d0e24d2e785eb-1.webp",
-    "alt": "Design archive image, Ebooks & publications; file title Cc361Ed654E35D9A467D0E24D2E785Eb 1. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Ebooks & publications; file title Cc361Ed654E35D9A467D0E24D2E785Eb 1."
   },
   {
     "categoryId": "ebooks",
     "categoryLabel": "Ebooks & publications",
     "title": "Cc361Ed654E35D9A467D0E24D2E785Eb",
     "image": "/assets/gallery/ebooks/cc361ed654e35d9a467d0e24d2e785eb.webp",
-    "alt": "Design archive image, Ebooks & publications; file title Cc361Ed654E35D9A467D0E24D2E785Eb. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Ebooks & publications; file title Cc361Ed654E35D9A467D0E24D2E785Eb."
   },
   {
     "categoryId": "ebooks",
     "categoryLabel": "Ebooks & publications",
     "title": "D640168D0A6Cb07Fb50615Ab79B445B1",
     "image": "/assets/gallery/ebooks/d640168d0a6cb07fb50615ab79b445b1.webp",
-    "alt": "Design archive image, Ebooks & publications; file title D640168D0A6Cb07Fb50615Ab79B445B1. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Ebooks & publications; file title D640168D0A6Cb07Fb50615Ab79B445B1."
   },
   {
     "categoryId": "ebooks",
     "categoryLabel": "Ebooks & publications",
     "title": "D8B34Ffe82F61E00E4274A4F28538Eeb",
     "image": "/assets/gallery/ebooks/d8b34ffe82f61e00e4274a4f28538eeb.webp",
-    "alt": "Design archive image, Ebooks & publications; file title D8B34Ffe82F61E00E4274A4F28538Eeb. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Ebooks & publications; file title D8B34Ffe82F61E00E4274A4F28538Eeb."
   },
   {
     "categoryId": "ebooks",
     "categoryLabel": "Ebooks & publications",
     "title": "Fe445C695Db989A67096B770E041Bcb7",
     "image": "/assets/gallery/ebooks/fe445c695db989a67096b770e041bcb7.webp",
-    "alt": "Design archive image, Ebooks & publications; file title Fe445C695Db989A67096B770E041Bcb7. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Ebooks & publications; file title Fe445C695Db989A67096B770E041Bcb7."
   },
   {
     "categoryId": "brochures",
@@ -404,48 +404,48 @@ export const galleryItems = [
     "categoryLabel": "Brochures",
     "title": "092F23877Db4F1734F100551C986938C",
     "image": "/assets/gallery/brochures/092f23877db4f1734f100551c986938c.webp",
-    "alt": "Design archive image, Brochures; file title 092F23877Db4F1734F100551C986938C. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Brochures; file title 092F23877Db4F1734F100551C986938C."
   },
   {
     "categoryId": "brochures",
     "categoryLabel": "Brochures",
     "title": "88392Aacab905817Db92C3Dd14B422D6",
     "image": "/assets/gallery/brochures/88392aacab905817db92c3dd14b422d6.webp",
-    "alt": "Design archive image, Brochures; file title 88392Aacab905817Db92C3Dd14B422D6. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Brochures; file title 88392Aacab905817Db92C3Dd14B422D6."
   },
   {
     "categoryId": "brochures",
     "categoryLabel": "Brochures",
     "title": "Ceb5Bef06874F5E0Db411535748B33Fb",
     "image": "/assets/gallery/brochures/ceb5bef06874f5e0db411535748b33fb.webp",
-    "alt": "Design archive image, Brochures; file title Ceb5Bef06874F5E0Db411535748B33Fb. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Brochures; file title Ceb5Bef06874F5E0Db411535748B33Fb."
   },
   {
     "categoryId": "brochures",
     "categoryLabel": "Brochures",
     "title": "Cf969348A4217F22F7Aa6E9Dabf7C6Ea",
     "image": "/assets/gallery/brochures/cf969348a4217f22f7aa6e9dabf7c6ea.webp",
-    "alt": "Design archive image, Brochures; file title Cf969348A4217F22F7Aa6E9Dabf7C6Ea. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Brochures; file title Cf969348A4217F22F7Aa6E9Dabf7C6Ea."
   },
   {
     "categoryId": "brochures",
     "categoryLabel": "Brochures",
     "title": "Df9Fd67C04A6D84E74E0D85F205E4997",
     "image": "/assets/gallery/brochures/df9fd67c04a6d84e74e0d85f205e4997.webp",
-    "alt": "Design archive image, Brochures; file title Df9Fd67C04A6D84E74E0D85F205E4997. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Brochures; file title Df9Fd67C04A6D84E74E0D85F205E4997."
   },
   {
     "categoryId": "brochures",
     "categoryLabel": "Brochures",
     "title": "E5C26C74Feaf7C51E112165Bd729Bed6",
     "image": "/assets/gallery/brochures/e5c26c74feaf7c51e112165bd729bed6.webp",
-    "alt": "Design archive image, Brochures; file title E5C26C74Feaf7C51E112165Bd729Bed6. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Brochures; file title E5C26C74Feaf7C51E112165Bd729Bed6."
   },
   {
     "categoryId": "brochures",
     "categoryLabel": "Brochures",
     "title": "F19C7Efa670Dfbccf3391661Afd54802",
     "image": "/assets/gallery/brochures/f19c7efa670dfbccf3391661afd54802.webp",
-    "alt": "Design archive image, Brochures; file title F19C7Efa670Dfbccf3391661Afd54802. Individual creator credit is unconfirmed."
+    "alt": "Design archive image, Brochures; file title F19C7Efa670Dfbccf3391661Afd54802."
   }
 ];

@@ -20,7 +20,7 @@ Vite binds to `0.0.0.0` for live previews. Build the static site with `npm run b
 - `/projects/heritage-digital-age.html` — British Council Africa Cultural Heritage in the Digital Age Symposium, West African Edition.
 - `/works.html` — filterable gallery and image lightbox for the design archive.
 - `/about.html` — designer profile and professional experience.
-- `/contact.html` — phone and email contact links, LinkedIn and résumé.
+- `/contact.html` — phone and email contact links and LinkedIn.
 - `/portfolio-a.html` and `/portfolio-b.html` — preserved portfolio PDFs.
 
 ## Project structure
@@ -38,7 +38,7 @@ Vite binds to `0.0.0.0` for live previews. Build the static site with `npm run b
 - `public/assets/frederic-idowu-portrait.webp` — the user-provided portrait, optimized as WebP and used on the homepage and About page.
 - `public/assets/fonts/` — local fonts and license files.
 - `public/assets/portfolios/` — preserved Portfolio A and Portfolio B PDFs and previews.
-- `public/Frederic-Idowu-Resume.pdf` — résumé download.
+- `public/Frederic-Idowu-Resume.pdf` — retained résumé PDF asset, no longer linked from the site.
 
 ## Content and attribution
 
